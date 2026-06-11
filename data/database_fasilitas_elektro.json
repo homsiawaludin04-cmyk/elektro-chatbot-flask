@@ -1,0 +1,37 @@
+{
+  "facilities_info": {
+    "stages": {
+      "ruang_kelas": {
+        "nama": "🏫 Ruang Kelas & Perkuliahan",
+        "definisi": "Fasilitas utama penunjang kegiatan belajar mengajar teori mahasiswa Teknik Elektro Untirta.",
+        "lokasi": "Gedung A (Lantai 2-3) dan Gedung B (Lantai 2-3).",
+        "kapasitas": "Kelas Kecil (maksimal 40 mahasiswa) dan Kelas Besar/Aula (80-100 mahasiswa).",
+        "kondisi_dan_fasilitas": "Dilengkapi dengan AC, Proyektor (Infocus), Whiteboard, dan kursi kuliah standar. AC rutin diservis setiap awal semester.",
+        "catatan_penting": "Jika menemukan kerusakan AC atau proyektor, segera laporkan ke pihak Tata Usaha."
+      },
+      "fasilitas_umum": {
+        "nama": "🚻 Fasilitas Umum Kampus",
+        "definisi": "Fasilitas dasar gedung yang disediakan untuk kenyamanan harian seluruh civitas akademik.",
+        "toilet": "Tersedia di setiap lantai (ujung koridor) dengan pemisahan khusus pria dan wanita.",
+        "mushola": "Mushola jurusan berada di Lantai 1 (dekat tangga utama). Untuk kapasitas lebih besar, bisa menggunakan Mushola Teknik di Gedung I.",
+        "area_parkir": "Parkir motor mahasiswa wajib di area belakang gedung dengan menunjukkan STNK. Parkir mobil di area depan (kapasitas terbatas).",
+        "kantin_teknik": "Kantin Teknik (Kotek) berada di sisi samping gedung, menyediakan berbagai makanan berat, camilan, dan minuman."
+      },
+      "fasilitas_pendukung": {
+        "nama": "⚡ Fasilitas Pendukung Akademik",
+        "definisi": "Fasilitas ekstra untuk mendukung produktivitas, pengerjaan tugas, dan riset mandiri mahasiswa.",
+        "koneksi_wi_fi": "Wi-Fi 'Untirta-Juara' mencakup seluruh area gedung. Login menggunakan NIM dan Password SIAKAD masing-masing.",
+        "ruang_baca": "Terletak di Lantai 2 (Perpustakaan Mini), menyediakan koleksi cetak skripsi alumni Elektro dan buku diktat kuliah.",
+        "aula_seminar": "Berada di Lantai 3, biasa digunakan untuk pelaksanaan Semhas, Sidang Skripsi, atau acara besar Himpunan (HMET).",
+        "akses_listrik": "Stopkontak/colokan tersedia di setiap sudut ruang kelas serta area lobi/koridor gedung untuk pengisian daya laptop."
+      }
+    },
+    "general_topics": {
+      "peminjaman_ruang": "📝 **PROSEDUR PEMINJAMAN RUANG JURUSAN**:\n1. Cek ketersediaan jadwal ruang kosong ke Admin Tata Usaha (TU).\n2. Buat surat permohonan peminjaman resmi dari Himpunan (HMET) atau Ketua Kelas.\n3. Mintalah tanda tangan persetujuan ke Sekretaris Jurusan.\n4. Serahkan dokumen surat yang sudah ditandatangani ke TU minimal H-3 sebelum kegiatan dimulai.",
+
+      "pelaporan_kerusakan": "🛠️ **PROSEDUR PELAPORAN KERUSAKAN FASILITAS**:\nJika Anda menemukan fasilitas yang terganggu (seperti AC mati, proyektor rusak, atau kursi kuliah patah):\n- Segera datang ke Kantor Tata Usaha (Lantai 1).\n- Temui 'Bagian Perlengkapan' atau laporkan langsung ke staf OB yang sedang bertugas agar segera ditindaklanjuti.",
+
+      "akses_malam": "🌙 **ATURAN AKSES DAN IZIN LEMBUR MALAM**:\nGedung Teknik Elektro secara reguler akan dikunci rapat pada pukul 18.00 WIB. Bagi mahasiswa yang memiliki agenda mendesak (seperti lembur tugas akhir, riset laboratorium, atau persiapan proker himpunan):\n- Wajib mengurus **Surat Izin Lembur** terlebih dahulu.\n- Surat harus ditandatangani resmi oleh Dosen Pembimbing atau Kepala Laboratorium (Kalab) terkait."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "procedure_intents": {
+    "peminjaman_ruang": [
+      "pinjam ruang",
+      "peminjaman ruangan",
+      "pinjam kelas",
+      "peminjaman aula",
+      "prosedur pinjam",
+      "surat peminjaman",
+      "ijin pakai ruang",
+      "izin pakai kelas"
+    ],
+    "pelaporan_kerusakan": [
+      "lapor rusak",
+      "ac mati",
+      "proyektor rusak",
+      "infocus mati",
+      "kursi patah",
+      "fasilitas rusak",
+      "lapor tata usaha",
+      "lapor tu",
+      "perlengkapan rusak"
+    ],
+    "akses_malam": [
+      "akses malam",
+      "lembur malam",
+      "izin lembur",
+      "surat lembur",
+      "kunci gedung",
+      "pulang malam",
+      "ngerjain proker malam",
+      "buka lab malam"
+    ]
+  },
+  "facility_names": {
+    "ruang_kelas": [
+      "ruang kelas",
+      "perkuliahan",
+      "gedung a",
+      "gedung b",
+      "kapasitas kelas",
+      "aula",
+      "tempat kuliah"
+    ],
+    "fasilitas_umum": [
+      "fasilitas umum",
+      "toilet",
+      "wc",
+      "mushola",
+      "sholat",
+      "parkir",
+      "stnk",
+      "kantin",
+      "kotek",
+      "makanan"
+    ],
+    "fasilitas_pendukung": [
+      "fasilitas pendukung",
+      "wifi",
+      "wi-fi",
+      "internet",
+      "untirta-juara",
+      "ruang baca",
+      "perpustakaan",
+      "skripsi alumni",
+      "stopkontak",
+      "colokan",
+      "charge laptop",
+      "listrik"
+    ]
+  }
+}

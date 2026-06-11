@@ -1,0 +1,114 @@
+{
+  "stage_names": {
+    "sempro": [
+      "sempro",
+      "seminar proposal",
+      "proposal",
+      "bab 1-3",
+      "ganti judul",
+      "ditolak total"
+    ],
+    "semhas": [
+      "semhas",
+      "seminar hasil",
+      "hasil penelitian",
+      "bab 4-5",
+      "logbook penelitian"
+    ],
+    "sidang": [
+      "sidang",
+      "pendadaran",
+      "meja hijau",
+      "ujian komprehensif",
+      "lulus sidang",
+      "sarjana",
+      "yudisium",
+      "sidang ulang",
+      "tugas akhir"
+    ]
+  },
+  "topics": {
+    "definisi": ["definisi", "apa itu", "pengertian", "maksudnya"],
+    "syarat": [
+      "syarat",
+      "persyaratan",
+      "minimal sks",
+      "acc pembimbing",
+      "toefl",
+      "eprt"
+    ],
+    "dokumen": [
+      "dokumen",
+      "berkas",
+      "file",
+      "lampiran",
+      "kartu bimbingan",
+      "naskah"
+    ],
+    "alur": ["alur", "prosedur", "cara daftar", "langkah", "tahapan"],
+    "pelaksanaan": [
+      "pelaksanaan",
+      "durasi",
+      "audiens",
+      "terbuka",
+      "tertutup",
+      "berapa menit"
+    ],
+    "penilaian": ["penilaian", "kriteria lulus", "nilai", "indikator"],
+    "revisi": ["revisi", "perbaikan", "batas waktu revisi", "deadline revisi"],
+    "mengulang": ["mengulang", "tidak lulus", "gagal"]
+  },
+  "general_intents": {
+    "konsultasi_skripsi": [
+      "konsultasi",
+      "bimbingan",
+      "berapa kali bimbingan",
+      "etika menghubungi dosen",
+      "hubungi dospem"
+    ],
+    "topik_riset_skripsi": [
+      "topik riset",
+      "judul skripsi",
+      "ide penelitian",
+      "topik ktk",
+      "topik kst",
+      "topik kik"
+    ],
+    "perbedaan_semhas_sidang": [
+      "perbedaan semhas",
+      "beda semhas",
+      "semhas vs sidang"
+    ],
+    "bayar_ukt_tinggal_sidang": [
+      "bayar ukt",
+      "potongan ukt",
+      "ukt tinggal sidang",
+      "ukt 50%",
+      "kebijakan ukt"
+    ],
+    "konversi": [
+      "konversi skripsi",
+      "konversi mbkm",
+      "lomba nasional",
+      "pkm skripsi"
+    ],
+    "format_laporan": [
+      "format laporan",
+      "margin",
+      "font",
+      "spasi",
+      "kertas a4",
+      "template skripsi"
+    ],
+    "syarat_belum_terpenuhi": [
+      "belum terpenuhi",
+      "nilai d",
+      "dilarang mendaftar"
+    ]
+  },
+  "role_intents": {
+    "koordinator": ["koordinator ta", "ploting penguji", "jadwal sidang"],
+    "penguji": ["dosen penguji", "tim penguji", "revisi penguji"],
+    "dospem": ["dosen pembimbing", "pembimbing", "dospem", "acc dospem"]
+  }
+}

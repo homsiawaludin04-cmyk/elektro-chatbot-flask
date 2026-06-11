@@ -1,0 +1,31 @@
+{
+  "publications_info": {
+    "journals": {
+      "jurnal_volt": {
+        "nama": "Jurnal VOLT (Jurnal Ilmiah Pendidikan Teknik Elektro)",
+        "deskripsi": "Jurnal ilmiah berkala yang diterbitkan oleh Jurusan Teknik Elektro Untirta. Terakreditasi SINTA (Cek web untuk update terbaru).",
+        "scope": "Bidang Tenaga Listrik, Telekomunikasi, Kendali, Elektronika, dan Pendidikan Teknik Elektro.",
+        "link": "jurnal.untirta.ac.id/index.php/VOLT"
+      }
+    },
+    "guidelines": {
+      "submission": {
+        "nama": "Prosedur Submit Artikel (OJS)",
+        "info": "1. Registrasi akun di website OJS Jurnal.\n2. Login dan pilih 'New Submission'.\n3. Checklist persyaratan.\n4. Upload File Naskah (Format Word/Doc).\n5. Isi Metadata (Judul, Abstrak, Penulis).\n6. Konfirmasi dan Klik 'Finish Submission'."
+      },
+      "template": {
+        "nama": "Format & Template Penulisan",
+        "info": "1. Format: 2 Kolom (biasanya), Kertas A4.\n2. Font: Times New Roman.\n3. Sitasi: Menggunakan IEEE Style.\n4. Tools: Wajib menggunakan Mendeley/Zotero untuk referensi.\n\n*Unduh Template Jurnal VOLT terbaru di menu 'Author Guidelines' pada website OJS."
+      },
+      "review_process": {
+        "nama": "Proses Review & LoA",
+        "info": "Alur: Submit -> Cek Plagiasi (Turnitin) -> Reviewer (Mitra Bebestari) -> Revisi Author -> Accepted -> Publish.\n\n*Waktu: Proses review memakan waktu 1-3 bulan. Jika diterima, Anda akan mendapatkan Letter of Acceptance (LoA) yang bisa dipakai untuk syarat sidang."
+      }
+    },
+    "general_faq": {
+      "biaya_publikasi": "Untuk Jurnal VOLT (Internal), biasanya GRATIS untuk mahasiswa Untirta. Namun untuk jurnal eksternal/internasional, biaya bervariasi (APC) tergantung kebijakan jurnal.",
+      "akun_ojs": "Jika lupa password OJS, gunakan fitur 'Forgot Password' di halaman login. Jika error, hubungi Admin Pengelola Jurnal (biasanya ada kontak WhatsApp di website).",
+      "turnitin": "Batas maksimal kemiripan (similarity) Turnitin untuk artikel ilmiah biasanya < 20% atau < 25%. Cek mandiri sebelum submit."
+    }
+  }
+}

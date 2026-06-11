@@ -1,0 +1,144 @@
+{
+  "curriculum_general_intents": {
+    "kurikulum": [
+      "kurikulum baru",
+      "apa itu obe",
+      "outcome based education",
+      "sistem obe",
+      "kurikulum elektro",
+      "struktur matkul",
+      "kurikulum untirta"
+    ],
+    "alasan_kurikulum": [
+      "kenapa pakai obe",
+      "alasan kurikulum",
+      "tujuan obe",
+      "iabee",
+      "fortei",
+      "standarisasi internasional"
+    ],
+    "alur_studi": [
+      "roadmap",
+      "peta jalan",
+      "alur studi",
+      "semester 1",
+      "semester 3",
+      "semester 5",
+      "semester 6",
+      "semester 7",
+      "tahun pertama",
+      "tahun kedua",
+      "tahun ketiga",
+      "tahun keempat",
+      "basic science",
+      "core engineering"
+    ]
+  },
+  "curriculum_rules": {
+    "prasyarat_penting": [
+      "syarat matkul",
+      "mata kuliah prasyarat",
+      "aturan ambil matkul",
+      "prasyarat",
+      "ga bisa ambil",
+      "kunci matkul",
+      "skripsi harus lulus apa"
+    ]
+  },
+  "course_names": {
+    "kalkulus_1": ["kalkulus 1", "kalkulus i", "kal 1", "matematika analitis"],
+    "fisika_1": ["fisika 1", "fisika i", "fisdas 1", "mekanika klasik"],
+    "dasar_sistem_tenaga_listrik": [
+      "dasar sistem tenaga listrik",
+      "dstl",
+      "dasar tenaga listrik",
+      "arus kuat dasar"
+    ],
+    "algoritma_dan_pemrograman": [
+      "algoritma dan pemrograman",
+      "alpro",
+      "coding",
+      "live coding",
+      "pemrograman dasar"
+    ],
+    "rangkaian_listrik_1": [
+      "rangkaian listrik 1",
+      "rangkaian listrik i",
+      "rl 1",
+      "arus searah",
+      "dc"
+    ],
+    "elektronika_daya": [
+      "elektronika daya",
+      "elday",
+      "semikonduktor daya",
+      "inverter",
+      "chopper"
+    ],
+    "robotika": ["robotika", "robot", "mobile robot", "kinematika robot"],
+    "sistem_tertanam": [
+      "sistem tertanam",
+      "embedded system",
+      "rtos",
+      "mikrokontroler modern"
+    ],
+    "pengolahan_sinyal_digital": [
+      "pengolahan sinyal digital",
+      "psd",
+      "dsp",
+      "matlab",
+      "fourier",
+      "filter fir"
+    ],
+    "kecerdasan_buatan": [
+      "kecerdasan buatan",
+      "ai",
+      "artificial intelligence",
+      "fuzzy",
+      "jaringan saraf tiruan"
+    ],
+    "komunikasi_data": [
+      "komunikasi data",
+      "komdat",
+      "osi layer",
+      "protokol jaringan"
+    ],
+    "mesin_listrik_1": [
+      "mesin listrik 1",
+      "mesin listrik i",
+      "meslis 1",
+      "transformator",
+      "trafo"
+    ],
+    "teknik_tegangan_tinggi": [
+      "teknik tegangan tinggi",
+      "ttt",
+      "isolasi tembus",
+      "proteksi petir",
+      "korona"
+    ],
+    "mesin_listrik_2": [
+      "mesin listrik 2",
+      "mesin listrik ii",
+      "meslis 2",
+      "motor induksi",
+      "alternator"
+    ],
+    "machine_learning": [
+      "machine learning",
+      "pembelajaran mesin",
+      "ml",
+      "supervised learning",
+      "svm",
+      "deep learning"
+    ],
+    "rekayasa_perangkat_lunak": [
+      "rekayasa perangkat lunak",
+      "rpl",
+      "sdlc",
+      "uml",
+      "srs"
+    ],
+    "big_data": ["big data", "hadoop", "spark", "data skala besar"]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "stages": {
+    "sempro": {
+      "nama": "Seminar Proposal (Sempro)",
+      "definisi": "Tahap awal di mana mahasiswa mempresentasikan Rencana Penelitian (Bab 1-3) untuk dinilai kelayakannya lanjut ke penelitian.",
+      "syarat": "1. Lulus mata kuliah Metodologi Penelitian (nilai min C).\n2. Telah menempuh minimal 110 SKS (sesuai aturan prodi).\n3. Draft Proposal sudah di-ACC oleh Dosen Pembimbing.",
+      "dokumen": "Formulir pendaftaran, Kartu bimbingan (minimal 4x), Draft Proposal (jilid lakban), Transkrip nilai sementara.",
+      "alur": "Daftar ke Admin Prodi -> Penjadwalan oleh Koordinator -> Distribusi Undangan -> Pelaksanaan Seminar.",
+      "pelaksanaan": "Durasi: 45-60 menit. Audiens: Terbuka untuk mahasiswa lain. Isi: Presentasi Bab 1-3.",
+      "penilaian": "Kelayakan topik, Penguasaan materi, Metode penelitian. Status: Lanjut / Revisi / Ganti Judul.",
+      "revisi": "Revisi maksimal 2 minggu setelah seminar. Jika lewat, wajib seminar ulang.",
+      "mengulang": "Jika proposal ditolak total, mahasiswa wajib mencari judul baru dan daftar sempro ulang."
+    },
+    "semhas": {
+      "nama": "Seminar Hasil (Semhas)",
+      "definisi": "Tahap presentasi Hasil Penelitian (Bab 4-5) yang telah selesai dilakukan dan analisis data.",
+      "syarat": "1. Sudah lulus Sempro.\n2. Penelitian selesai 100% dan Draft Laporan ACC Pembimbing.\n3. Menunjukkan bukti bebas lab/peminjaman alat.",
+      "dokumen": "Draft Skripsi Lengkap (Bab 1-5), Kartu bimbingan pasca Sempro, Logbook penelitian.",
+      "alur": "Daftar di Prodi -> Cek Plagiasi (Turnitin) -> Penjadwalan -> Seminar.",
+      "pelaksanaan": "Durasi: 60 menit. Audiens: Terbuka. Isi: Fokus pada Hasil dan Pembahasan (Bab 4).",
+      "penilaian": "Kebenaran analisis data, kesesuaian hasil dengan tujuan, kemampuan menjawab pertanyaan.",
+      "revisi": "Biasanya revisi minor sebelum lanjut ke Sidang Meja Hijau."
+    },
+    "sidang": {
+      "nama": "Sidang Akhir (Pendadaran)",
+      "definisi": "Ujian komprehensif tertutup untuk mempertahankan skripsi di hadapan dewan penguji sebagai syarat gelar Sarjana.",
+      "syarat": "1. Lulus Semhas dan Revisi ACC.\n2. TOEFL/EPrT skor minimal 450.\n3. Bebas Pustaka & Bebas Lab.\n4. IPK memenuhi syarat lulus.",
+      "dokumen": "Skripsi Final (Hardcover), Transkrip Final, Sertifikat TOEFL, Bukti Artikel Ilmiah/Jurnal.",
+      "alur": "Daftar Sidang -> Validasi Berkas -> Ujian Sidang -> Yudisium (Pengumuman Lulus).",
+      "pelaksanaan": "Durasi: 60-90 menit. Audiens: TERTUTUP (Hanya mahasiswa & penguji). Isi: Pertanggungjawaban ilmiah penuh.",
+      "penilaian": "Sikap (Attitude), Penguasaan Materi Komprehensif, Kualitas Skripsi. Nilai: A/B/C/Tidak Lulus.",
+      "pasca_sidang": "Revisi Pasca Sidang (maks 1 bulan) -> Tanda tangan pengesahan -> Jilid Skripsi -> Daftar Wisuda.",
+      "mengulang": "Jika tidak lulus sidang, mahasiswa diberi kesempatan sidang ulang (re-exam) dalam waktu tertentu."
+    }
+  },
+  "general_topics": {
+    "konsultasi_skripsi": "Konsultasi dilakukan minimal 8-12 kali selama pengerjaan skripsi. Gunakan kartu bimbingan untuk mencatat progres. Etika menghubungi dosen: Gunakan bahasa formal, salam, dan perhatikan jam kerja.",
+    "topik_riset_skripsi": "Topik riset disesuaikan konsentrasi:\n- KTK: Antena, Jaringan, IoT.\n- KST: Audit Energi, Proteksi, EBT.\n- KIK: Robotika, PLC, Sistem Cerdas.",
+    "perbedaan_semhas_sidang": "BEDA SEMHAS vs SIDANG:\n- Semhas: Latihan/Progress Report, Audiens Terbuka, Fokus perbaikan naskah.\n- Sidang: Ujian Penentuan Lulus/Gelar, Tertutup, Fokus pertanggungjawaban ilmiah.",
+    "bayar_ukt_tinggal_sidang": "Jika mahasiswa HANYA tinggal sidang (skripsi sudah selesai, tinggal ujian): Biasanya ada kebijakan bayar 50% atau cuti bayar jika sidang dilakukan sebelum tanggal tertentu. Cek kalender akademik terbaru.",
+    "konversi": "Skripsi bisa dikonversi dari Program MBKM (Magang/Studi Independen) atau Lolos PKM/Lomba Nasional, sesuai kebijakan prodi (biasanya dikonversi nilai A, tapi tetap wajib menyusun laporan & sidang).",
+    "format_laporan": "Format Laporan Skripsi (TA): Kertas A4 80gr, Margin 4-4-3-3, Font Times New Roman 12, Spasi 1.5. Download template resmi di website jurusan.",
+    "syarat_belum_terpenuhi": "Jika syarat belum terpenuhi (misal kurang bimbingan atau nilai D di transkrip), mahasiswa DILARANG mendaftar seminar/sidang sampai syarat tersebut diperbaiki."
+  },
+  "roles": {
+    "koordinator": "Koordinator TA bertugas mengatur jadwal seminar/sidang, ploting dosen penguji, dan validasi syarat administrasi.",
+    "penguji": "Dosen Penguji (biasanya 2-3 orang) bertugas menguji pemahaman mahasiswa dan memberikan masukan revisi. Penguji Sempro biasanya sama dengan Penguji Sidang.",
+    "dospem": "Dosen Pembimbing bertugas mengarahkan materi penelitian. Validasi (ACC) dari dospem adalah syarat mutlak untuk bisa daftar seminar/sidang."
+  }
+}

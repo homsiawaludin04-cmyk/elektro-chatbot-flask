@@ -1,0 +1,153 @@
+{
+  "dosen_info": {
+    "profiles": {
+      "romi": {
+        "nama_lengkap": "Dr. Romi Wiryadinata, M.Eng.",
+        "nip": "198307032009121006",
+        "bidang_keahlian": "Sensor and Instrumentation, Robotic, Telecontrol, Disaster and Mitigation, Embedded System",
+        "konsentrasi": "Instrumentasi Kendali (KIK)",
+        "matkul_umum": [
+          "Sensor dan Pengondisi Sinyal",
+          "Mikrokontroler dan Antarmuka",
+          "Robotika dan Sistem Otonom",
+          "Elektronika Instrumentasi"
+        ],
+        "kompetensi": "Expert of Robotics and Telecontrol Engineering",
+        "kontak": "Email: romi.wiryadinata@untirta.ac.id / WA Admin KIK",
+        "lokasi": "Ruang Dosen Kendali, Lantai 5 Gedung Dekanat FT Untirta",
+        "review": "Sangat suportif dalam membimbing riset praktis atau perlombaan robotika. Penjelasan materi hardware sangat detail.",
+        "riset": "Pengembangan Prototipe Deteksi Zona Sambaran Petir Berbasis Multisensor Yang Disesuaikan Dengan Karakteristik Petir Di Indonesia",
+        "pengalaman_industri": "Konsultan Ahli Sistem Telemetri dan Kebencanaan di Banten (2021-2024)"
+      },
+      "irma": {
+        "nama_lengkap": "Dr. Irma Saraswati, S.Si., M.T.",
+        "nip": "197807242003122001",
+        "bidang_keahlian": "Electronic Device, Electronic Material, Electronic Instrumentation, Electrical System, IoT Application",
+        "konsentrasi": "Sistem Tenaga (KST)",
+        "matkul_umum": [
+          "Elektronika Daya",
+          "Material Komponen Elektro",
+          "Rangkaian Listrik II",
+          "Pengukuran Besaran Elektrik"
+        ],
+        "kompetensi": "Expert of Electronic Materials and Power System Instrumentation",
+        "kontak": "Email: irma.saraswati@untirta.ac.id (Disarankan membuat janji via email terlebih dahulu)",
+        "lokasi": "Ruang Dosen Power, Lantai 5 Gedung Dekanat FT Untirta",
+        "review": "Beliau sangat detail dan terstruktur saat mengajar. Dasarnya adalah sains (S.Si), jadi pemahaman rumus dasarnya sangat kuat.",
+        "riset": "Monitoring Kekeruhan Dan Ketinggian Air Tertiary Clarifier WTP Green Technology Berbasis IoT",
+        "pengalaman_industri": "Reviewer Nasional Jurnal Terakreditasi bidang Instrumentasi Elektronika"
+      },
+      "alimuddin": {
+        "nama_lengkap": "Prof. Dr. Alimuddin, S.T., M.M., M.T.",
+        "nip": "197204172008121004",
+        "bidang_keahlian": "Smart controll, Artificial Intelligence, Renewable Energy, Multivariable Control, Sensor, Process Control System",
+        "konsentrasi": "Instrumentasi Kendali (KIK)",
+        "matkul_umum": [
+          "Dasar Sistem Kendali",
+          "Matematika Teknik",
+          "Sistem Kendali Digital"
+        ],
+        "kompetensi": "Prof. Dr. of Electrical and Computer Engineering",
+        "kontak": "Email: alimuddin@untirta.ac.id (Disarankan menemui langsung di ruangan)",
+        "lokasi": "lantai 5 gedung dekanat FT Untirta, Jurusan Teknik Elektro",
+        "review": "Beliau sangat disiplin waktu. Pastikan Anda paham kalkulus sebelum mengambil kelas beliau.",
+        "riset": "Pengembangan Smart Control dan Monitoring Digitalisasi Suhu Kelembaban, intensitas cahaya Inkubator Bayi Berbasis Wireless Sensor Network (2025)",
+        "pengalaman_industri": "Pernah menjabat sebagai Senior Engineer di PT Krakatau Steel (2010-2015)"
+      },
+      "wahyuni": {
+        "nama_lengkap": "Dr. ir. Wahyuni Martiningsih, M.T.",
+        "nip": "196303132001122001",
+        "bidang_keahlian": "Power Quality, Renewable Energy, Power Electronics, Electrical System",
+        "konsentrasi": "Sistem Tenaga (KST)",
+        "matkul_umum": [
+          "Energi terbarukan",
+          "Rangkaian Listrik",
+          "Dasar Elektro"
+        ],
+        "kompetensi": "Certified Ethical Hacker (CEH), CCNA",
+        "kontak": "wahyuni@kampus.ac.id / WA Admin Jurusan",
+        "lokasi": "lantai 5 gedung dekanat FT Untirta, Jurusan Teknik Elektro",
+        "review": "Penjelasan sangat praktis dan sering memberikan studi kasus nyata.",
+        "riset": "Pengembangan Model Pendidikan Lingkungan Hidup berbasis stakeholder social mapping dan Internet of Things di Kota Serang",
+        "pengalaman_industri": "Konsultan IT Network di beberapa perusahaan startup Jakarta"
+      },
+      "rocky": {
+        "nama_lengkap": "Dr. Eng. Rocky Alfanz, S.T., M.Sc.",
+        "nip": "198103282010121001",
+        "bidang_keahlian": "Biomedical Engineering, Photovoltaic System, Power Electronics, Renewable Energy",
+        "konsentrasi": "Sistem Tenaga (KST)",
+        "matkul_umum": [
+          "Elektronika Daya",
+          "Sistem Konversi Energi Listrik",
+          "Teknik Tegangan Tinggi",
+          "Pengantar Sistem Biomedika"
+        ],
+        "kompetensi": "Doctor of Engineering in Power Electronics and Renewable Energy",
+        "kontak": "Email: rocky.alfanz@untirta.ac.id / Ruang Dosen KST",
+        "lokasi": "Lantai 5 Gedung Dekanat FT Untirta, Jurusan Teknik Elektro",
+        "review": "Lulusan luar negeri yang sangat terstruktur dalam mengajar. Sangat disarankan bagi mahasiswa arus kuat yang tertarik dengan konversi energi matahari (solar cell).",
+        "riset": "Perancangan Shelter Charging Station sepeda listrik berbasis teknologi fotovoltaik sebagai strategi pendukung program Smart Green Campus di Fakultas Teknik Untirta (2022)",
+        "pengalaman_industri": "Konsultan Sistem Panel Surya dan Energi Terbarukan di Provinsi Banten"
+      },
+      "teguh": {
+        "nama_lengkap": "Dr. Eng. Teguh Firmansyah, S.T., M.T.",
+        "nip": "198710212012121001",
+        "bidang_keahlian": "Wireless Communication, Antenna Propagation, RF Microwave, Applied Machine Learning",
+        "konsentrasi": "Telekomunikasi Komputer (KTK)",
+        "matkul_umum": [
+          "Medan Elektromagnetik",
+          "Sistem Komunikasi Nirkabel",
+          "Perancangan Antena",
+          "Dasar Telekomunikasi"
+        ],
+        "kompetensi": "Doctor of Engineering in Wireless Communication and RF Microwave",
+        "kontak": "Email: teguhfirmansyah@untirta.ac.id (Aktif membimbing riset di lab)",
+        "lokasi": "Laboratorium Telekomunikasi, Lantai 1 Gedung Laboratorium FT Untirta",
+        "review": "Beliau sangat visioner, produktif menulis jurnal internasional Bereputasi, dan sering mengawinkan ilmu Telko murni dengan Machine Learning.",
+        "riset": "Machine Learning Model Based on Universal Sentence Encoder and Tensor-Flow for Matching Algorithm on Collabolio Collaborative Platform (2024)",
+        "pengalaman_industri": "Principal Researcher dalam pengembangan perangkat RF & Antena Komersial"
+      },
+      "rian": {
+        "nama_lengkap": "Rian Fahrizal, S.T., M.Eng.",
+        "nip": "197510262005011001",
+        "bidang_keahlian": "Computer Networks, Artificial Intelligence, Artificial Neural Networks, Expert System, Web Programming",
+        "konsentrasi": "Telekomunikasi Komputer (KTK)",
+        "matkul_umum": [
+          "Jaringan Komputer",
+          "Kecerdasan Buatan (AI)",
+          "Pemrograman Web",
+          "Sistem Operasi"
+        ],
+        "kompetensi": "Expert of Computer Networking and Artificial Intelligence Systems",
+        "kontak": "Email: rian.fahrizal@untirta.ac.id / WA Ruang Dosen KTK",
+        "lokasi": "Lantai 5 Gedung Dekanat FT Untirta, Jurusan Teknik Elektro",
+        "review": "Pakar jaringan komputer dan pemrograman web. Sangat membimbing mahasiswa yang ingin mengambil Tugas Akhir bertema arsitektur jaringan atau kecerdasan buatan berbasis web.",
+        "riset": "Publikasi Electrical Tomography Sensor Modelling for Detection of Fuel Proportion in Vessel (2023)",
+        "pengalaman_industri": "Network Administrator dan Konsultan Infrastruktur IT Instansi Pemerintahan Banten"
+      },
+      "masjudin": {
+        "nama_lengkap": "Masjudin, S.T., M.Eng.",
+        "nip": "198312312019031018",
+        "bidang_keahlian": "Internet of Things (IoT), Wireless Network, Embedded Algorithm, Industrial Automation",
+        "konsentrasi": "Instrumentasi Kendali (KIK)",
+        "matkul_umum": [
+          "Internet of Things (IoT)",
+          "Sistem Tertanam (Embedded System)",
+          "Algoritma dan Pemrograman",
+          "Elektronika Dasar"
+        ],
+        "kompetensi": "Expert of Internet of Things and Wireless Sensor Network Systems",
+        "kontak": "Email: masjudin@untirta.ac.id (Bisa ditemui di lab kendali saat jam kuliah)",
+        "lokasi": "Laboratorium Instrumentasi dan Kendali, Gedung Lab Teknik Elektro Untirta",
+        "review": "Sangat telaten dalam membimbing pengerjaan proyek IoT berbasis mikrokontroler. Penjelasan algoritma pemrogramannya sangat runtut dan mudah dipahami pemula.",
+        "riset": "Pengembangan Smart Control dan Monitoring Digitalisasi Suhu Kelembaban, intensitas cahaya Inkubator Bayi Berbasis Wireless Sensor Network (2025)",
+        "pengalaman_industri": "Developer Sistem Otomasi Industri dan Monitoring Berbasis Nirkabel (2018-2023)"
+      }
+    },
+    "general": {
+      "jumlah_dosen": "Saat ini Jurusan Teknik Elektro memiliki total 45 Dosen Tetap dan 5 Dosen Luar Biasa.",
+      "peran_dosen_wali": "Dosen Wali berperan sebagai orang tua akademik yang bertugas memvalidasi KRS, memberikan konsultasi masalah akademik, dan memantau perkembangan studi mahasiswa.",
+      "dosen_konsentrasi": "Dosen per konsentrasi dibagi menjadi tiga kelompok:\n1. Telekomunikasi & Komputer (KTK): Dipimpin oleh rumpun dosen IT.\n2. Instrumentasi & Kendali (KIK): Berpusat pada dosen sistem otomasi.\n3. Sistem Tenaga Listrik (KST): Berpusat pada dosen arus kuat (power)."
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "praktikum_intents": {
+    "asisten_praktikum": [
+      "asisten praktikum",
+      "asprak",
+      "aslab",
+      "syarat jadi aslab"
+    ],
+    "jadwal_praktikum": ["jadwal praktikum", "kapan praktikum", "shift"],
+    "jumlah_praktikum": ["jumlah praktikum", "berapa modul", "banyak modul"],
+    "pendaftaran_praktikum": [
+      "daftar praktikum",
+      "pendaftaran praktikum",
+      "portal praktikum"
+    ],
+    "prosedur_praktikum": [
+      "prosedur praktikum",
+      "alur praktikum",
+      "tugas pendahuluan",
+      "tp"
+    ],
+    "sistem_penilaian_praktikum": [
+      "sistem penilaian",
+      "bobot nilai",
+      "nilai praktikum"
+    ],
+    "syarat_praktikum": ["syarat praktikum", "wajib membawa", "jas lab"],
+
+    "praktikum_konsentrasi": [
+      "praktikum konsentrasi",
+      "praktikum peminatan",
+      "praktikum semester 5",
+      "praktikum semester 6",
+      "praktikum arus kuat",
+      "praktikum arus lemah"
+    ],
+    "praktikum_ktk": [
+      "praktikum ktk",
+      "praktikum telekomunikasi",
+      "praktikum komputer",
+      "praktikum jarkom",
+      "praktikum fiber optik",
+      "praktikum skso",
+      "praktikum antena"
+    ],
+    "praktikum_kst": [
+      "praktikum kst",
+      "praktikum tenaga",
+      "praktikum power",
+      "praktikum mesin listrik",
+      "praktikum tegangan tinggi",
+      "praktikum proteksi"
+    ],
+    "praktikum_kik": [
+      "praktikum kik",
+      "praktikum instrumentasi",
+      "praktikum kendali",
+      "praktikum kontrol",
+      "praktikum plc",
+      "praktikum scada",
+      "praktikum robotika"
+    ]
+  }
+}

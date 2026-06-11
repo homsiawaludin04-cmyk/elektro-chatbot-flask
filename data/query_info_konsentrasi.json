@@ -1,0 +1,60 @@
+{
+  "concentration_names": {
+    "ktk": [
+      "ktk",
+      "telekomunikasi",
+      "komputer",
+      "nirkabel",
+      "fiber optik",
+      "serat optik",
+      "telkom",
+      "sinyal",
+      "internet",
+      "antena"
+    ],
+    "kst": [
+      "kst",
+      "sistem tenaga",
+      "arus kuat",
+      "power",
+      "tegangan tinggi",
+      "gardu induk",
+      "trafo",
+      "sutet",
+      "mesin listrik",
+      "ebt",
+      "energi baru terbarukan",
+      "pln"
+    ],
+    "kik": [
+      "kik",
+      "instrumentasi",
+      "kendali",
+      "kontrol",
+      "arus lemah",
+      "otomasi",
+      "robot",
+      "robotika",
+      "plc",
+      "scada",
+      "sensor",
+      "pabrik"
+    ]
+  },
+  "topics": {
+    "definisi": ["definisi", "apa itu", "pengertian", "maksudnya"],
+    "fokus": ["fokus", "mempelajari apa", "belajar apa aja", "pembahasan"],
+    "matkul": ["mata kuliah", "matkul", "daftar matkul"],
+    "prospek": ["prospek", "kerja", "lulusan", "karir", "jadi apa"]
+  },
+  "general_intents": {
+    "perbedaan_konsentrasi": [
+      "perbedaan",
+      "bedanya",
+      "pilihan konsentrasi",
+      "peminatan apa saja",
+      "ada apa aja"
+    ],
+    "memilih_konsentrasi": ["tips memilih", "bingung", "rekomendasi pilih"]
+  }
+}

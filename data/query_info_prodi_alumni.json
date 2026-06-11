@@ -1,0 +1,101 @@
+{
+  "prospect_fields": {
+    "kst": [
+      "tenaga",
+      "arus kuat",
+      "bumn kelistrikan",
+      "pln",
+      "pembangkit",
+      "transmisi",
+      "kst"
+    ],
+    "ktk": [
+      "telekomunikasi",
+      "komputer",
+      "jaringan",
+      "it",
+      "software",
+      "network",
+      "telkom",
+      "iot",
+      "ktk"
+    ],
+    "kik": [
+      "instrumentasi",
+      "kendali",
+      "kontrol",
+      "robotika",
+      "otomasi",
+      "plc",
+      "pabrik",
+      "kik"
+    ]
+  },
+  "topics": {
+    "akreditasi": [
+      "akreditasi",
+      "sertifikasi prodi",
+      "status prodi",
+      "lam teknik"
+    ],
+    "cakupan_studi_elektro": [
+      "belajar apa",
+      "cakupan studi",
+      "bidang ilmu",
+      "materi elektro",
+      "peminatan"
+    ],
+    "perbedaan_kuliah_smk": ["smk", "vokasi", "beda smk", "perbedaan kuliah"],
+    "perbandingan_teori_praktik": [
+      "praktikum berapa persen",
+      "teori",
+      "praktik",
+      "komposisi kuliah"
+    ],
+    "ipk_rata_rata_lulusan": [
+      "ipk",
+      "rata-rata ipk",
+      "cumlaude",
+      "nilai lulusan"
+    ],
+    "kemampuan_dasar_elektro": [
+      "kemampuan dasar",
+      "modal masuk elektro",
+      "skill dasar",
+      "matematika",
+      "fisika"
+    ],
+    "tracking_kerja_alumni": [
+      "tracer study",
+      "waktu tunggu",
+      "gaji",
+      "sebaran kerja",
+      "kerja di mana"
+    ],
+    "skill_lulusan_elektro": [
+      "kompetensi wajib",
+      "hard skill",
+      "soft skill",
+      "sertifikasi lulusan",
+      "etap",
+      "matlab"
+    ],
+    "loker": [
+      "loker",
+      "lowongan",
+      "info kerja",
+      "cdc untirta",
+      "linkedin alumni"
+    ]
+  },
+  "general_intents": {
+    "definisi_jurusan": [
+      "apa itu teknik elektro",
+      "pengertian",
+      "definisi",
+      "gambaran umum",
+      "profil prodi",
+      "jurusan elektro"
+    ]
+  }
+}

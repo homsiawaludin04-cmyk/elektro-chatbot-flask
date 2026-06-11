@@ -1,0 +1,67 @@
+{
+  "labs_info": {
+    "student_labs": {
+      "lab_dasar_elektro": {
+        "nama": "Lab Dasar Elektro (Dasel)",
+        "lokasi": "Gedung A Lantai 1",
+        "fokus": "Praktikum dasar seperti Rangkaian Listrik, Elektronika Dasar, dan Fisika Dasar.",
+        "alat_utama": "Osiloskop Analog, Multimeter, Power Supply DC, Breadboard, Kit Komponen Dasar.",
+        "kepala_lab": "Bapak/Ibu [Nama Kalab Dasel]"
+      },
+      "lab_telekomunikasi": {
+        "nama": "Lab Telekomunikasi & Multimedia",
+        "lokasi": "Gedung B Lantai 2",
+        "fokus": "Sistem Komunikasi, Antena, Propagasi Gelombang, dan Pengolahan Sinyal.",
+        "alat_utama": "Spectrum Analyzer, Network Analyzer, Kit Fiber Optik, Modul Antena.",
+        "kepala_lab": "Bapak/Ibu [Nama Kalab Telkom]"
+      },
+      "lab_kendali": {
+        "nama": "Lab Sistem Kendali & Instrumentasi",
+        "lokasi": "Gedung A Lantai 2",
+        "fokus": "Robotika, PLC, SCADA, dan Sistem Kontrol Otomatis.",
+        "alat_utama": "PLC Siemens/Omron, Lengan Robot, Modul PID, Sensor & Transduser.",
+        "kepala_lab": "Bapak/Ibu [Nama Kalab Kendali]"
+      },
+      "lab_sistem_tenaga": {
+        "nama": "Lab Sistem Tenaga Listrik (Power)",
+        "lokasi": "Gedung Workshop (Belakang)",
+        "fokus": "Mesin Listrik, Transmisi, Distribusi, dan Tegangan Tinggi.",
+        "alat_utama": "Motor/Generator Set, Modul Transmisi, Transformator 3 Fasa, Panel Distribusi.",
+        "kepala_lab": "Bapak/Ibu [Nama Kalab Power]"
+      },
+      "lab_komputer": {
+        "nama": "Lab Komputer & Jaringan",
+        "lokasi": "Gedung B Lantai 1",
+        "fokus": "Jaringan Komputer (Cisco/Mikrotik), Pemrograman, dan IoT.",
+        "alat_utama": "PC High Spec, Router/Switch, Server Rack, Kit IoT (Raspberry Pi/Arduino).",
+        "kepala_lab": "Bapak/Ibu [Nama Kalab Komputer]"
+      }
+    },
+    "research_labs": {
+      "lab_riset_energi": {
+        "nama": "Lab Riset Energi Baru Terbarukan (EBT)",
+        "fokus": "Penelitian Solar Cell, Turbin Angin, dan Baterai.",
+        "akses": "Khusus Dosen dan Mahasiswa Skripsi (Tugas Akhir)."
+      },
+      "lab_riset_cerdas": {
+        "nama": "Lab Riset Sistem Cerdas & Robotika Lanjut",
+        "fokus": "Artificial Intelligence, Deep Learning, dan Humanoid Robot.",
+        "akses": "Khusus Dosen dan Mahasiswa Skripsi (Tugas Akhir)."
+      },
+      "lab_riset_siber": {
+        "nama": "Lab Riset Keamanan Siber & Forensik",
+        "fokus": "Cyber Security, Malware Analysis, dan Network Forensics.",
+        "akses": "Khusus Dosen dan Mahasiswa Skripsi (Tugas Akhir)."
+      }
+    },
+    "general": {
+      "tata_tertib_lab": "1. Wajib pakai jas lab dan sepatu tertutup.\n2. Dilarang makan/minum.\n3. Tas ditaruh di loker.\n4. Pinjam alat pakai KTM.",
+      "syarat_aslab": "Syarat jadi Asisten Lab (Aslab): Minimal semester 3, nilai mata kuliah praktikum terkait minimal B, lulus tes tulis dan wawancara.",
+      "peminjaman_alat": "Isi form peminjaman di laboran -> Serahkan KTM -> Cek kondisi alat -> Kembalikan tepat waktu.",
+      "pelaporan_kerusakan_lab": "Jika alat rusak, JANGAN disembunyikan. Segera lapor ke laboran atau aslab bertugas untuk dicatat di logbook kerusakan.",
+      "perbedaan_lab_mahasiswa_dosen": "Lab Mahasiswa digunakan untuk praktikum rutin mata kuliah (Teaching Lab). Lab Dosen digunakan khusus untuk penelitian skripsi, tesis, atau proyek dosen (Research Lab).",
+      "staf_lab": "Setiap lab dikelola oleh Kepala Lab (Dosen) dan Laboran (Teknisi PLP) yang standby di jam kerja.",
+      "izin_lab": "Untuk menggunakan lab di luar jam praktikum, ajukan 'Surat Izin Penggunaan Lab' yang ditandatangani Kalab dan Ketua Jurusan."
+    }
+  }
+}

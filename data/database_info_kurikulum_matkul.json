@@ -1,0 +1,232 @@
+{
+  "info_kurikulum_matkul": {
+    "curriculum_info": {
+      "kurikulum": {
+        "nama": "Outcome-Based Education (OBE)",
+        "deskripsi": "Kurikulum Teknik Elektro Universitas Sultan Ageng Tirtayasa (Untirta) saat ini menerapkan kurikulum baru berbasis Outcome-Based Education (OBE), yang diselaraskan dengan rekomendasi nasional FORTEI (Forum Pendidikan Tinggi Teknik Elektro Indonesia) serta mendukung program Merdeka Belajar Kampus Merdeka (MBKM). Kurikulum ini dirancang untuk memastikan mahasiswa tidak hanya menguasai teori, tetapi juga memiliki capaian pembelajaran (kompetensi nyata) yang siap pakai di industri.",
+        "struktur": "Struktur Matkul:\n1. **MK Wajib Universitas:** Agama, Pancasila, Bahasa Indonesia.\n2. **MK Dasar Teknik:** Kalkulus, Fisika Dasar, Kimia.\n3. **MK Inti Elektro:** Rangkaian Listrik, Medan Elektromagnetik, Sistem Kendali, Telekomunikasi.\n4. **MK Pilihan Konsentrasi:** Diambil mulai semester 5/6.\n5. **MK MBKM:** Opsi konversi hingga 20 SKS untuk kegiatan di luar kampus."
+      },
+      "alasan_kurikulum": {
+        "judul": "Mengapa Kurikulum Ini?",
+        "poin_utama": "Standarisasi Internasional (OBE & IABEE), Kebutuhan Industri Masa Depan, dan Fleksibilitas Akademik (MBKM)",
+        "penjelasan": " Menyesuaikan sistem penilaian agar berfokus pada hasil capaian pembelajaran mahasiswa, demi mengejar akreditasi unggul nasional maupun internasional.  Mengintegrasikan perkembangan teknologi mutakhir seperti kecerdasan buatan, IoT, dan otomasi industri yang sangat dibutuhkan oleh kawasan industri Cilegon dan global."
+      },
+      "alur_studi": {
+        "judul": "Peta Jalan (Roadmap) Studi:",
+        "tahun_1": "🔴 **Tahun 1 (Basic Science):** Penguatan sains dasar seperti Kalkulus 1, Fisika 1, Kimia Dasar, Algoritma dan Pemrograman, serta dasar keahlian digital lewat Teknik Digital & Praktikum.  Lanjutan analisis matematika tingkat lanjut (Kalkulus 2, Fisika 2), pengenalan Matematika Teknik, serta pengenalan inti bidang elektro seperti Dasar Sistem Tenaga Listrik.",
+        "tahun_2": "🟡 **Tahun 2 (Core Engineering):** Mempelajari arsitektur dasar listrik dan komponen aktif lewat Rangkaian Listrik 1, Elektronika Analog, Medan Elektromagnetik, serta kemampuan komputasi menggunakan perangkat lunak teknik. Pendalaman materi transisi ke sistem kompleks seperti Rangkaian Listrik 2, Sistem Linier, Mikroprosesor & Mikrokontroler, serta dasar penunjang riset seperti Metodologi Penelitian.",
+        "tahun_3": "🟢 **Tahun 3 (Concentration & Advanced):** Mahasiswa memilih Konsentrasi (KTK/KST/KIK) dan mengambil mata kuliah pilihan pendalam.",
+        "tahun_4": "🔵 **Tahun 4 (Final Year & Professional):** Melaksanakan Kerja Praktek (KP) di industri (seperti area manufaktur/pembangkit di Cilegon dan sekitarnya), mengambil mata kuliah pilihan penunjang, serta menyusun proposal Capstone Design / Tugas Akhir."
+      }
+    },
+    "general_faq": {
+      "prasyarat_penting": "⚠️ **Info Prasyarat:** Perhatikan alur prasyarat! Anda tidak bisa mengambil *Skripsi* jika belum lulus *Metodologi Penelitian*. Anda tidak bisa ambil *Rangkaian Listrik II* jika *Rangkaian Listrik I* belum lulus."
+    },
+    "courses_database": {
+      "kalkulus_1": {
+        "nama": "Kalkulus 1",
+        "jenis": "wajib",
+        "konsentrasi": "umum",
+        "semester": 1,
+        "sks": 4,
+        "praktikum": false,
+        "deskripsi": "Mempelajari dasar matematika analitis sistem keteknikan meliputi sistem bilangan real, fungsi, limit, turunan, dan dasar integral.",
+        "metode": "Tatap muka dan latihan soal terpandu",
+        "penilaian": "Tugas 20%, Kuis 15%, UTS 30%, UAS 35%",
+        "dosen": ["Dosen Tim Matematika Dasar FT"]
+      },
+      "fisika_1": {
+        "nama": "Fisika 1",
+        "jenis": "wajib",
+        "konsentrasi": "umum",
+        "semester": 1,
+        "sks": 4,
+        "praktikum": true,
+        "deskripsi": "Membahas prinsip mekanika klasik, gaya, vektor, hukum Newton, kerja, energi, serta mekanika fluida statis dan dinamis.",
+        "metode": "Tatap muka, diskusi kelompok, dan eksperimen laboratorium",
+        "penilaian": "Tugas 15%, Praktikum 25%, UTS 30%, UAS 30%",
+        "dosen": ["Dosen Fisika Dasar FT"]
+      },
+      "dasar_sistem_tenaga_listrik": {
+        "nama": "Dasar Sistem Tenaga Listrik",
+        "jenis": "wajib",
+        "konsentrasi": "umum",
+        "semester": 1,
+        "sks": 2,
+        "praktikum": false,
+        "deskripsi": "Pengenalan komprehensif struktur makro sistem kelistrikan dari hulu ke hilir yang mencakup unit pembangkitan, sistem transmisi jaringan, dan distribusi beban.",
+        "metode": "Kuliah mimbar dan studi kasus interaktif",
+        "penilaian": "Keaktifan 10%, Tugas 30%, UTS 30%, UAS 30%",
+        "dosen": ["Dr. Supriyanto", "Heri Haryanto, M.T."]
+      },
+      "algoritma_dan_pemrograman": {
+        "nama": "Algoritma dan Pemrograman",
+        "jenis": "wajib",
+        "konsentrasi": "umum",
+        "semester": 1,
+        "sks": 3,
+        "praktikum": true,
+        "deskripsi": "Melatih logika penyelesaian masalah keteknikan dengan pemodelan algoritma terstruktur dan implementasi sintaks bahasa pemrograman tingkat tinggi.",
+        "metode": "Tatap muka, live coding, dan praktikum komputer",
+        "penilaian": "Tugas & Proyek Kode 30%, Ujian Lab 20%, UTS 25%, UAS 25%",
+        "dosen": ["Cuffi Alfisahrin, M.T.", "Dosen Tim Komputer"]
+      },
+      "rangkaian_listrik_1": {
+        "nama": "Rangkaian Listrik 1",
+        "jenis": "wajib",
+        "konsentrasi": "umum",
+        "semester": 3,
+        "sks": 3,
+        "praktikum": true,
+        "deskripsi": "Mempelajari hukum-hukum dasar rangkaian arus searah (DC), teorema jaringan (Thevenin, Norton, Superposisi), analisis simpul dan mesh, serta respons transien komponen RLC.",
+        "metode": "Tatap muka, latihan soal intensif, dan praktikum perangkat keras",
+        "penilaian": "Tugas Mandiri 20%, Nilai Praktikum 20%, UTS 30%, UAS 30%",
+        "dosen": ["Ir. Rianto, M.T.", "Dr. Ing. Teguh Firmansyah"]
+      },
+      "elektronika_daya": {
+        "nama": "Elektronika Daya",
+        "jenis": "wajib_pilihan",
+        "konsentrasi": "tenaga",
+        "semester": 5,
+        "sks": 3,
+        "praktikum": true,
+        "deskripsi": "Membahas aplikasi komponen semikonduktor daya untuk konversi dan pemrosesan energi listrik seperti rangkaian penyearah (AC-DC), inverter (DC-AC), dan chopper (DC-DC).",
+        "metode": "Tatap muka, simulasi software, dan eksperimen modul",
+        "penilaian": "Tugas/Kuis 20%, Laporan Praktikum 20%, UTS 30%, UAS 30%",
+        "dosen": ["Dr. Romi Wiryadinata", "Budi Hartono, M.T."]
+      },
+      "robotika": {
+        "nama": "Robotika",
+        "jenis": "pilihan",
+        "konsentrasi": "kendali",
+        "semester": 5,
+        "sks": 3,
+        "praktikum": false,
+        "deskripsi": "Mempelajari kinematika dan dinamika manipulator robot, sistem aktuator, navigasi robot bergerak (mobile robot), serta integrasi sensor lingkungan.",
+        "metode": "Tatap muka, demonstrasi alat, dan proyek tim",
+        "penilaian": "Tugas Kelompok 20%, Proyek Mini Robot 30%, UTS 25%, UAS 25%",
+        "dosen": ["Dr. Anwar Mujadin", "Suryana, M.T."]
+      },
+      "sistem_tertanam": {
+        "nama": "Sistem Tertanam",
+        "jenis": "wajib_pilihan",
+        "konsentrasi": "kendali",
+        "semester": 5,
+        "sks": 3,
+        "praktikum": false,
+        "deskripsi": "Desain perangkat keras dan lunak berbasis mikrokontroler arsitektur modern untuk aplikasi sistem monitoring dan kendali seketika (Real-Time Operating System).",
+        "metode": "PBL (Project-Based Learning) dan diskusi kelas",
+        "penilaian": "Proyek Capstone Mandiri 40%, UTS 30%, UAS 30%",
+        "dosen": ["Imamul Muttakin, Ph.D.", "Dosen Tim Instrumentasi"]
+      },
+      "pengolahan_sinyal_digital": {
+        "nama": "Pengolahan Sinyal Digital",
+        "jenis": "wajib_pilihan",
+        "konsentrasi": "telekomunikasi",
+        "semester": 5,
+        "sks": 3,
+        "praktikum": true,
+        "deskripsi": "Representasi sinyal dalam domain waktu dan frekuensi, transformasi-Z, Fast Fourier Transform (FFT), serta pemodelan filter digital IIR dan FIR.",
+        "metode": "Tatap muka, analisis matematis, dan simulasi MATLAB",
+        "penilaian": "Tugas & Kuis 25%, Laporan Lab 20%, UTS 25%, UAS 30%",
+        "dosen": ["Dr. Alimuddin", "Anggoro Suryo Pramudyo, M.T."]
+      },
+      "kecerdasan_buatan": {
+        "nama": "Kecerdasan Buatan",
+        "jenis": "wajib",
+        "konsentrasi": "umum",
+        "semester": 4,
+        "sks": 3,
+        "praktikum": false,
+        "deskripsi": "Mempelajari konsep dasar AI meliputi representasi pengetahuan, logika samar (fuzzy logic), jaringan saraf tiruan (artificial neural networks), algoritma genetika, dan sistem pakar untuk menyelesaikan masalah keteknikan.",
+        "metode": "Tatap muka, studi kasus, dan simulasi algoritma",
+        "penilaian": "Tugas 25%, Keaktifan & Diskusi 15%, UTS 30%, UAS 30%",
+        "dosen": ["Prof. Dr. Alimuddin", "Dr. Irma Saraswati, M.T."]
+      },
+      "komunikasi_data": {
+        "nama": "Komunikasi Data",
+        "jenis": "wajib_pilihan",
+        "konsentrasi": "telekomunikasi",
+        "semester": 5,
+        "sks": 3,
+        "praktikum": false,
+        "deskripsi": "Membahas model OSI layer, transmisi sinyal data digital dan analog, media transmisi, teknik enkoding, deteksi dan koreksi kesalahan, serta protokol jaringan data komunikasi terpadu.",
+        "metode": "Kuliah mimbar, analisis protokol jaringan, dan tugas kelompok",
+        "penilaian": "Tugas Mandiri 20%, Kuis 15%, UTS 30%, UAS 35%",
+        "dosen": ["Dr. Ing. Teguh Firmansyah", "Rian Fahrizal, M.Eng."]
+      },
+      "mesin_listrik_1": {
+        "nama": "Mesin Listrik 1",
+        "jenis": "wajib_pilihan",
+        "konsentrasi": "tenaga",
+        "semester": 5,
+        "sks": 3,
+        "praktikum": false,
+        "deskripsi": "Prinsip dasar konversi energi elektromekanik yang berfokus pada struktur, pemodelan, rangkaian ekivalen, pengujian, dan karakteristik operasional Transformator serta Mesin Arus Searah (DC).",
+        "metode": "Tatap muka dan latihan soal pemodelan matematis",
+        "penilaian": "Tugas harian 20%, Kuis berkala 20%, UTS 30%, UAS 30%",
+        "dosen": ["Muhamad Otong, M.T.", "Dr. Supriyanto"]
+      },
+      "teknik_tegangan_tinggi": {
+        "nama": "Teknik Tegangan Tinggi",
+        "jenis": "wajib_pilihan",
+        "konsentrasi": "tenaga",
+        "semester": 5,
+        "sks": 3,
+        "praktikum": false,
+        "deskripsi": "Membahas mekanisme tembus media isolasi (gas, cair, padat), pembangkitan dan pengukuran tegangan tinggi AC/DC/Impuls, fenomena korona, serta sistem proteksi petir pada jaringan transmisi daya.",
+        "metode": "Tatap muka, pemecahan masalah kegagalan isolasi, dan diskusi kelompok",
+        "penilaian": "Tugas & Analisis Kasus 30%, UTS 30%, UAS 40%",
+        "dosen": ["Adi Nugraha, M.T.", "Heri Haryanto, M.T."]
+      },
+      "mesin_listrik_2": {
+        "nama": "Mesin Listrik 2",
+        "jenis": "wajib_pilihan",
+        "konsentrasi": "tenaga",
+        "semester": 6,
+        "sks": 2,
+        "praktikum": true,
+        "deskripsi": "Lanjutan analisis mesin listrik yang berfokus pada prinsip kerja, karakteristik torsi-kecepatan, dan pengasutan mesin AC, mencakup Motor Induksi (asinkron) dan Mesin Sinkron (alternator).",
+        "metode": "Tatap muka dan praktikum pengujian motor/generator di laboratorium",
+        "penilaian": "Tugas 15%, Nilai Praktikum Terintegrasi 25%, UTS 30%, UAS 30%",
+        "dosen": ["Muhamad Otong, M.T.", "Dr. Supriyanto"]
+      },
+      "machine_learning": {
+        "nama": "Machine Learning",
+        "jenis": "pilihan",
+        "konsentrasi": "telekomunikasi",
+        "semester": 6,
+        "sks": 3,
+        "praktikum": false,
+        "deskripsi": "Penerapan algoritma pembelajaran mesin untuk pengenalan pola data elektro, mencakup Supervised Learning (regresi, SVM), Unsupervised Learning (clustering), hingga dasar Deep Learning.",
+        "metode": "Project-Based Learning (PBL) dan implementasi kode (Python)",
+        "penilaian": "Tugas 20%, Proyek Mini Model ML 30%, UTS 25%, UAS 25%",
+        "dosen": ["Prof. Dr. Alimuddin", "Cuffi Alfisahrin, M.T."]
+      },
+      "rekayasa_perangkat_lunak": {
+        "nama": "Rekayasa Perangkat Lunak",
+        "jenis": "pilihan",
+        "konsentrasi": "telekomunikasi",
+        "semester": 6,
+        "sks": 2,
+        "praktikum": false,
+        "deskripsi": "Prinsip siklus hidup pengembangan perangkat lunak (SDLC), pemodelan sistem menggunakan UML, manajemen proyek software, kualitas pengujian, serta arsitektur backend komputer.",
+        "metode": "Tatap muka dan pengerjaan dokumen spesifikasi sistem (SRS)",
+        "penilaian": "Tugas Kelompok 30%, UTS 35%, UAS 35%",
+        "dosen": ["Anggoro Suryo Pramudyo, M.T.", "Dosen Tim Komputer"]
+      },
+      "big_data": {
+        "nama": "Big Data",
+        "jenis": "pilihan",
+        "konsentrasi": "telekomunikasi",
+        "semester": 7,
+        "sks": 2,
+        "praktikum": false,
+        "deskripsi": "Mempelajari arsitektur dan teknologi pemrosesan data skala besar dengan karakteristik volume, velocity, dan variety, termasuk pengenalan ekosistem framework seperti Hadoop atau Spark.",
+        "metode": "Studi pustaka, analisis kasus data industri, dan diskusi panel",
+        "penilaian": "Review Jurnal/Paper 30%, UTS 30%, UAS 40%",
+        "dosen": ["Prof. Dr. Alimuddin", "Dr. Ing. Muhammad Iman Santoso"]
+      }
+    }
+  }
+}

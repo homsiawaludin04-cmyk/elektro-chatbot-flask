@@ -1,0 +1,76 @@
+{
+  "org_names": {
+    "hme": [
+      "hme",
+      "himpunan mahasiswa elektro",
+      "himpunan elektro",
+      "himpunan",
+      "kahim",
+      "sekre hme",
+      "divisi hme",
+      "sosmed hme",
+      "instagram hme"
+    ],
+    "urc": [
+      "urc",
+      "untirta robotic club",
+      "robotic club",
+      "klub robot",
+      "komunitas robot",
+      "robotika",
+      "kontes robot",
+      "kri",
+      "basecamp urc",
+      "ketua urc"
+    ]
+  },
+  "topics": {
+    "deskripsi": [
+      "apa itu",
+      "pengertian",
+      "definisi",
+      "tugasnya apa",
+      "fungsi",
+      "fokus kegiatan"
+    ],
+    "divisi": ["divisi", "departemen", "struktur"],
+    "lokasi": [
+      "lokasi",
+      "sekretariat",
+      "sekre",
+      "basecamp",
+      "di mana tempatnya",
+      "gedung pkm"
+    ],
+    "kahim": ["siapa ketua", "kahim", "ketua", "pimpinan"]
+  },
+  "activity_intents": {
+    "oprec": [
+      "oprec",
+      "open recruitment",
+      "daftar pengurus",
+      "daftar urc",
+      "daftar hme",
+      "syarat masuk",
+      "alur oprec"
+    ],
+    "kaderisasi": [
+      "kaderisasi",
+      "ldk",
+      "pra-ldk",
+      "lkmm",
+      "pembinaan",
+      "anggota resmi",
+      "jaket himpunan"
+    ],
+    "proker_unggulan": [
+      "proker",
+      "program kerja",
+      "acara hme",
+      "electro cup",
+      "elektro fest",
+      "kunjungan industri",
+      "seminar nasional"
+    ]
+  }
+}

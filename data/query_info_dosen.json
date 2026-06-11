@@ -1,0 +1,88 @@
+{
+  "dosen_profiles": {
+    "romi": [
+      "pak romi",
+      "romi wiryadinata",
+      "wiryadinata",
+      "dosen robotik",
+      "pakar robot",
+      "romi"
+    ],
+    "irma": [
+      "bu irma",
+      "irma saraswati",
+      "saraswati",
+      "dosen kst wanita",
+      "irma"
+    ],
+    "alimuddin": [
+      "prof alimuddin",
+      "pak alimuddin",
+      "prof alim",
+      "alimudin",
+      "ali",
+      "pak ali"
+    ],
+    "wahyuni": [
+      "bu wahyuni",
+      "bu yuni",
+      "wahyuni martiningsih",
+      "martiningsih",
+      "wahyuni",
+      "yuni"
+    ],
+    "rocky": [
+      "pak rocky",
+      "rocky alfanz",
+      "alfanz",
+      "rocky",
+      "roki",
+      "solar cell"
+    ],
+    "teguh": [
+      "pak teguh",
+      "teguh firmansyah",
+      "dosen antena",
+      "teguh",
+      "universal sentence encoder"
+    ],
+    "rian": [
+      "pak rian",
+      "rian fahrizal",
+      "fahrizal",
+      "jaringan komputer",
+      "jarkom",
+      "rian        "
+    ],
+    "masjudin": ["pak masjudin", "judin", "dosen iot", "pak mas", "mas"]
+  },
+  "dosen_general_topics": {
+    "jumlah_dosen": [
+      "berapa jumlah dosen",
+      "total dosen",
+      "banyaknya dosen",
+      "dosen tetap",
+      "dosen luar biasa"
+    ],
+    "peran_dosen_wali": [
+      "dosen wali",
+      "fungsi pa",
+      "pembimbing akademik",
+      "bimbingan krs",
+      "konsultasi krs",
+      "tugas dosen wali"
+    ],
+    "dosen_konsentrasi": [
+      "kelompok dosen",
+      "dosen ktk",
+      "dosen kik",
+      "dosen kst",
+      "kst",
+      "dosen arus kuat",
+      "ktk",
+      "telkom",
+      "kik",
+      "dosen telko"
+    ]
+  }
+}

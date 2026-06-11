@@ -1,0 +1,36 @@
+{
+  "organizations_info": {
+    "organizations": {
+      "hme": {
+        "nama": "HME (Himpunan Mahasiswa Elektro)",
+        "deskripsi": "Organisasi eksekutif tingkat jurusan yang mewadahi seluruh mahasiswa Teknik Elektro Untirta. Berfungsi sebagai pelaksana kegiatan kemahasiswaan dan jembatan aspirasi resmi ke Program Studi.",
+        "kahim": "Ketua Himpunan (Kahim) saat ini adalah Sdr. [Nama Kahim].",
+        "divisi": "1. Departemen Dalam Negeri (Dagri)\n2. Departemen Luar Negeri (Lugri)\n3. Departemen Kominfo\n4. Departemen Kaderisasi (PSDM)\n5. Departemen Minat & Bakat (Mikat)\n6. Departemen Kerohanian",
+        "lokasi": "Sekretariat HME berada di Gedung PKM Fakultas Teknik Lantai 1.",
+        "sosmed": "Instagram: @hme_untirta"
+      },
+      "urc": {
+        "nama": "URC (Untirta Robotic Club)",
+        "deskripsi": "Komunitas/Unit Kegiatan Mahasiswa khusus di bawah naungan Teknik Elektro yang berfokus pada riset, pengembangan, dan kompetisi di bidang robotika, otomatisasi, dan embedded system.",
+        "ketua": "Ketua URC saat ini adalah Sdr. [Nama Ketua URC].",
+        "fokus_kegiatan": "1. Riset divisi Robot KRAI, KRSTI, KRAI, dan KRSRI untuk Kontes Robot Indonesia (KRI).\n2. Workshop robotika internal untuk anggota baru.\n3. Proyek kolaborasi IoT dan kendali cerdas.",
+        "lokasi": "Basecamp/Laboratorium Riset URC berada di Gedung Workshop Elektro.",
+        "sosmed": "Instagram: @urc_untirta"
+      }
+    },
+    "activities": {
+      "oprec": {
+        "nama": "Open Recruitment (Oprec) Pengurus & Anggota",
+        "info": "Syarat Umum:\n1. Mahasiswa aktif Teknik Elektro Untirta.\n2. Untuk HME: Wajib telah lulus kaderisasi tingkat dasar (LDK/LKMM).\n3. Untuk URC: Terbuka bagi yang memiliki minat tinggi di bidang robotika/coding (tidak wajib bisa duluan).\n\n*Jadwal: Biasanya dibuka di awal kepengurusan baru setelah Musyawarah Besar (Mubes)."
+      },
+      "kaderisasi": {
+        "nama": "Kaderisasi & LDK",
+        "info": "Proses pembinaan resmi untuk calon anggota baru Teknik Elektro. Wajib diikuti oleh mahasiswa baru untuk mendapatkan hak penyerahan jaket himpunan dan menjadi anggota resmi HME."
+      },
+      "proker_unggulan": {
+        "nama": "Program Kerja & Agenda Unggulan",
+        "info": "1. Electro Cup / Elektro Fest (Pekan Olahraga, Seni, dan Elektro).\n2. Kontes Robot Internal Untirta (Penyaringan delegasi ke KRI).\n3. Seminar Nasional Teknologi dan Pelatihan PLC/Mikroprosedur.\n4. Bakti Sosial / Elektro Mengabdi (Pengabdian Masyarakat)."
+      }
+    }
+  }
+}

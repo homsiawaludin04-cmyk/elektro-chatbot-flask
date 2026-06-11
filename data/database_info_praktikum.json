@@ -1,0 +1,42 @@
+{
+  "praktikum_data": {
+    "details": {
+      "asisten_praktikum": {
+        "nama": "Asisten Praktikum (Asprak/Aslab)",
+        "info": "Asisten Praktikum (Asprak/Aslab) adalah mahasiswa yang dipilih untuk mendampingi praktikan. Syarat umum: Minimal semester 3, Nilai MK terkait minimal B/A, dan lulus tes seleksi (tulis & wawancara)."
+      },
+      "jadwal_praktikum": {
+        "nama": "Jadwal Pelaksanaan Praktikum",
+        "info": "Jadwal praktikum biasanya keluar 1 minggu sebelum pelaksanaan. Cek mading lab atau website resmi praktikum jurusan. Jangan lupa perhatikan shift (pagi/siang) sesuai kelompok Anda."
+      },
+      "jumlah_praktikum": {
+        "nama": "Jumlah Modul Praktikum",
+        "info": "Jumlah praktikum bervariasi. Untuk Lab Dasar (Fisdas/Dasel) biasanya ada 8-10 Modul. Untuk praktikum lanjut/konsentrasi biasanya 4-6 Modul per semester."
+      },
+      "pendaftaran_praktikum": {
+        "nama": "Pendaftaran Praktikum",
+        "info": "Pendaftaran praktikum dilakukan secara online melalui website/portal praktikum jurusan pada awal semester. Pastikan Anda sudah mengambil mata kuliah praktikum tersebut di KRS."
+      },
+      "praktikum_konsentrasi": {
+        "nama": "Praktikum Berbasis Konsentrasi (Peminatan)",
+        "info": "Praktikum konsentrasi mulai diambil oleh mahasiswa pada semester 5 dan 6 sesuai dengan fokus peminatan yang dipilih (KTK, KST, atau KIK).",
+        "ktk": "🥽 **Daftar Praktikum Konsentrasi Telekomunikasi & Komputer (KTK):**\n1. **Praktikum Jaringan Komputer Lanjut:** Menguji konfigurasi router, switching, siber, dan arsitektur jaringan data.\n2. **Praktikum Sistem Komunikasi Serat Optik (SKSO):** Pengukuran redaman fiber optik, splicing kabel, dan link budget optik.\n3. **Praktikum Antena & Propagasi:** Desain bumbung gelombang, pola radiasi antena, dan matching impedansi.",
+        "kst": "🥽 **Daftar Praktikum Konsentrasi Sistem Tenaga (KST):**\n1. **Praktikum Mesin-Mesin Listrik:** Pengujian motor DC/AC, generator sinkron, dan karakteristik transformator (trafo).\n2. **Praktikum Teknik Tegangan Tinggi:** Pengujian isolasi material, fenomena kegagalan dielektrik, dan simulasi surja petir.\n3. **Praktikum Proteksi Sistem Tenaga:** Kalibrasi relai pengaman, simulasi hubung singkat, dan sistem grounding.",
+        "kik": "🥽 **Daftar Praktikum Konsentrasi Instrumentasi & Kendali (KIK):**\n1. **Praktikum Sistem Kendali Digital:** Implementasi mikroprosedur, kontrol close-loop, PID, dan pemodelan sistem dinamik.\n2. **Praktikum PLC & SCADA:** Pemrograman diagram tangga (Ladder Diagram) untuk otomasi manufaktur dan monitoring industri.\n3. **Praktikum Elektronika Industri:** Desain rangkaian inverter, konverter daya, sensor, dan tranduser industri."
+      },
+      "prosedur_praktikum": {
+        "nama": "Prosedur & Alur Praktikum",
+        "info": "Alur Umum: 1. Daftar Online -> 2. Cetak Kartu Praktikum -> 3. Kerjakan Tugas Pendahuluan (TP) -> 4. Tes Awal -> 5. Pelaksanaan Praktikum -> 6. Laporan -> 7. Responsi/Ujian Akhir."
+      },
+      "sistem_penilaian_praktikum": {
+        "nama": "Sistem & Komponen Penilaian Praktikum",
+        "info": "Komponen Nilai biasanya: \n- Tugas Pendahuluan (TP): 10-15%\n- Keaktifan/Skill Lab: 30%\n- Laporan: 30%\n- Responsi/Ujian Akhir: 25-30%\n(Bobot bisa berbeda tergantung kebijakan masing-masing Lab)."
+      },
+      "syarat_praktikum": {
+        "nama": "Syarat Wajib Praktikum",
+        "info": "Syarat wajib mengikuti praktikum:\n1. Terdaftar di KRS.\n2. Membawa Kartu Kendali Praktikum.\n3. Memakai Jas Lab & Sepatu tertutup.\n4. Lulus Tugas Pendahuluan (TP) sebelum masuk lab."
+      }
+    },
+    "fallback": "Info praktikum mencakup jadwal, syarat, pendaftaran, dan nilai. Apa yang ingin Anda tanyakan? (Misal: 'Syarat jadi aslab' atau 'Gimana cara daftar praktikum')."
+  }
+}

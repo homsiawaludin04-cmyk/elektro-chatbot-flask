@@ -1,0 +1,198 @@
+{
+  "admin_general_intents": {
+    "jam_layanan": [
+      "jam kerja tu",
+      "jam operasional tu",
+      "jam layanan",
+      "tu buka jam berapa",
+      "tu tutup jam berapa",
+      "hari apa aja tu buka"
+    ],
+    "lokasi_tu": [
+      "lokasi tu",
+      "dimana ruang tu",
+      "kantor tu",
+      "tata usaha dimana",
+      "gedung tu"
+    ],
+    "email_resmi": [
+      "email jurusan",
+      "email resmi elektro",
+      "alamat email elektro",
+      "kirim berkas via email"
+    ]
+  },
+  "contact_intents": {
+    "admin_tu": ["kontak tu", "nomor wa tu", "wa sekretariat", "hubungi tu"],
+    "koordinator_kp": [
+      "koordinator kp",
+      "koor kp",
+      "pak masjudin kp",
+      "grup telegram kp",
+      "email kp"
+    ],
+    "koordinator_ta": [
+      "koordinator ta",
+      "koordinator skripsi",
+      "koor ta",
+      "pak rian ta",
+      "email ta",
+      "grup telegram ta"
+    ],
+    "koordinator_mbkm": [
+      "koordinator mbkm",
+      "koor mbkm",
+      "pak teguh mbkm",
+      "urusan mbkm"
+    ]
+  },
+  "dosen_contacts": {
+    "pak_rocky": [
+      "kontak pak rocky",
+      "wa pak rocky",
+      "ruang pak rocky",
+      "email pak rocky",
+      "rocky"
+    ],
+    "pak_masjudin": [
+      "kontak pak masjudin",
+      "wa pak masjudin",
+      "ruang pak masjudin",
+      "email pak masjudin",
+      "mas"
+    ],
+    "pak_romi": [
+      "kontak pak romi",
+      "wa pak romi",
+      "ruang pak romi",
+      "email pak romi",
+      "romi"
+    ],
+    "pak_teguh": [
+      "kontak pak teguh",
+      "wa pak teguh",
+      "ruang pak teguh",
+      "email pak teguh",
+      "kalab telko",
+      "teguh"
+    ],
+    "pak_rian": [
+      "kontak pak rian",
+      "wa pak rian",
+      "ruang pak rian",
+      "email pak rian",
+      "rian"
+    ],
+    "prof_alimuddin": [
+      "kontak prof alimuddin",
+      "wa prof alimuddin",
+      "ruang prof alimuddin",
+      "kontak prof alim",
+      "pak ali",
+      "ali"
+    ],
+    "bu_irma": [
+      "kontak bu irma",
+      "wa bu irma",
+      "ruang bu irma",
+      "email bu irma",
+      "irma"
+    ],
+    "pak_supriyanto": [
+      "kontak pak supriyanto",
+      "wa pak supriyanto",
+      "ruang pak supriyanto",
+      "email pak supriyanto",
+      "supri"
+    ],
+    "pak_iman": [
+      "kontak pak iman",
+      "wa pak iman",
+      "ruang pak iman",
+      "email pak iman"
+    ],
+    "pak_otong": [
+      "kontak pak otong",
+      "wa pak otong",
+      "ruang pak otong",
+      "email pak otong",
+      "otong"
+    ]
+  },
+  "service_intents": {
+    "surat_keterangan": [
+      "surat keterangan",
+      "aktif kuliah",
+      "surat pengantar kp",
+      "surat izin penelitian",
+      "rekomendasi beasiswa"
+    ],
+    "legalisasi_dokumen": [
+      "legalisir",
+      "legalisasi",
+      "ijazah asli",
+      "transkrip nilai",
+      "legalisir ijazah",
+      "biaya legalisir"
+    ],
+    "pengambilan_dokumen": [
+      "ambil ijazah",
+      "ambil transkrip",
+      "bebas pustaka",
+      "bebas lab",
+      "surat kuasa ijazah"
+    ],
+    "pengajuan_cuti": [
+      "cuti akademik",
+      "cara cuti",
+      "prosedur cuti",
+      "syarat cuti",
+      "minimal semester cuti",
+      "cuti siakad"
+    ],
+    "persyaratan_wisuda": [
+      "daftar wisuda",
+      "syarat wisuda",
+      "wisuda hardcover",
+      "repository",
+      "toefl wisuda",
+      "eprt wisuda",
+      "skpi"
+    ]
+  },
+  "krs_intents": {
+    "info_krs": [
+      "isi krs",
+      "krs penuh",
+      "krs bentrok",
+      "jadwal krs",
+      "siakad krs",
+      "krs draft"
+    ],
+    "perwalian": [
+      "perwalian",
+      "dosen wali",
+      "pembimbing akademik",
+      "pa",
+      "validasi krs",
+      "minta validasi",
+      "absensi kuliah"
+    ],
+    "jumlah_sks_semester": [
+      "aturan sks",
+      "maksimal sks",
+      "beban sks",
+      "ips krs",
+      "jatah sks",
+      "sks semester 1",
+      "paket sks"
+    ],
+    "cuti_krs": ["cuti pas krs", "cuti isi krs ga", "bayar ukt cuti"],
+    "revisi_krs": [
+      "revisi krs",
+      "batal tambah",
+      "pindah kelas krs",
+      "ubah matkul krs"
+    ]
+  }
+}

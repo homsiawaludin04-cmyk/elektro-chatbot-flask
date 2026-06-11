@@ -1,0 +1,37 @@
+{
+  "info_profil_prodi_alumni": {
+    "profile_info": {
+      "definisi_jurusan": "Teknik Elektro adalah bidang ilmu teknik yang mempelajari, mendesain, dan mengaplikasikan komponen, perangkat, dan sistem yang memanfaatkan listrik, elektronika, dan elektromagnetisme.",
+      "cakupan_studi_elektro": "Cakupan studi di Untirta sangat luas, meliputi:\n1. Sistem Tenaga (Pembangkitan, Transmisi, EBT).\n2. Telekomunikasi (Jaringan, Sinyal, Satelit).\n3. Kendali & Instrumentasi (Robotika, Otomasi).\n4. Komputer & Informatika (IoT, Cyber Security, AI).",
+      "akreditasi": "Saat ini, Program Studi Teknik Elektro Untirta telah terakreditasi **'UNGGUL'** oleh LAM Teknik (Lembaga Akreditasi Mandiri Program Studi Keteknikan).",
+      "ipk_rata_rata_lulusan": "Rata-rata IPK lulusan Teknik Elektro Untirta berkisar antara **3.25 hingga 3.50**. Banyak lulusan yang berhasil meraih predikat *Cumlaude* (Dengan Pujian).",
+      "kemampuan_dasar_elektro": "Untuk bertahan di Elektro, kemampuan dasar yang wajib dimiliki adalah:\n1. Matematika Kuat (Kalkulus, Aljabar).\n2. Fisika Dasar (Kelistrikan, Magnet).\n3. Logika Pemrograman (Algoritma).\n4. Kemampuan Analisis & Problem Solving.",
+      "perbedaan_kuliah_smk": "PERBEDAAN UTAMA:\n- **SMK/Vokasi:** Fokus pada *'How to Use/Repair'* (Teknis, Operator, Perbaikan Praktis).\n- **Kuliah (S1):** Fokus pada *'Why & How to Design'* (Analisis, Perancangan, Manajemen, dan Inovasi Sistem). Jadi kuliah lebih banyak hitungan dan konsep.",
+      "perbandingan_teori_praktik": "Komposisi kurikulum S1 Teknik Elektro umumnya adalah **60-70% Teori/Analisis** (di Kelas) dan **30-40% Praktik** (di Laboratorium/Proyek). Tujuannya mencetak Engineer yang kuat konsep, bukan sekadar teknisi."
+    },
+    "prospects": {
+      "umum": "Lulusan Teknik Elektro memiliki fleksibilitas karir tinggi. Sektor utama: Energi/Kelistrikan (BUMN), Telekomunikasi, Manufaktur/Otomasi, Minyak & Gas, hingga sektor IT (Software Engineering).",
+      "kst": {
+        "nama": "Prospek Sistem Tenaga (Arus Kuat)",
+        "posisi": "Electrical Engineer, Protection Engineer, Power System Analyst.",
+        "perusahaan": "PLN, Indonesia Power, Schneider Electric, Siemens, ABB, Perusahaan Tambang/Migas."
+      },
+      "ktk": {
+        "nama": "Prospek Telekomunikasi & Komputer",
+        "posisi": "Network Engineer, RF Engineer, IoT Developer, Cyber Security Analyst, Cloud Engineer.",
+        "perusahaan": "Telkomsel, Indosat, Huawei, Ericsson, Lintasarta, Startup Teknologi (Tokopedia/Gojek)."
+      },
+      "kik": {
+        "nama": "Prospek Instrumentasi & Kendali",
+        "posisi": "Automation Engineer, PLC Programmer, Instrumentation Engineer, Robotics Engineer.",
+        "perusahaan": "Pertamina, Unilever, Krakatau Steel, Chandra Asri, Toyota, Honda."
+      }
+    },
+    "job_info": {
+      "loker": "INFO LOKER: \n1. Pantau Instagram/Website CDC Untirta (Career Development Center).\n2. Grup LinkedIn 'Ikatan Alumni Elektro Untirta'.\n3. Mading Jurusan (biasanya info rekrutmen khusus mitra).\n4. Portal Jobstreet/LinkedIn (Keyword: Electrical Engineer).",
+      "tracking_kerja_alumni": "DATA TRACER STUDY:\n- Waktu Tunggu: Rata-rata 3-6 bulan setelah wisuda.\n- Sebaran: 60% Swasta/Multinasional, 20% BUMN, 10% Wirausaha, 10% Studi Lanjut (S2).\n- Gaji Awal: Rata-rata UMR s.d 8 Juta (tergantung industri).",
+      "skill_lulusan_elektro": "KOMPETENSI WAJIB:\n1. Hard Skill: Simulasi (ETAP/Matlab/Proteus), Coding (Python/C++), PLC, AutoCAD, Bahasa Inggris (TOEFL > 500).\n2. Soft Skill: Leadership, Problem Solving, Teamwork.\n3. Sertifikasi: K3 Listrik, CCNA (Jaringan), atau Kompetensi Insinyur."
+    },
+    "default_fallback": "Profil Prodi Teknik Elektro mencakup: Definisi, Akreditasi, Cakupan Studi, Prospek Kerja Lulusan, dan Tracer Study Alumni. Apa yang ingin Anda ketahui? (Misal: 'Prospek kerja arus kuat' atau 'Akreditasi elektro')."
+  }
+}

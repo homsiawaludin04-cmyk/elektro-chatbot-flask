@@ -1,0 +1,60 @@
+{
+  "sub_categories": {
+    "kp": [
+      "kerja praktik",
+      "kerja praktek",
+      "kp",
+      "seminar kp",
+      "dospem kp",
+      "laporan kp",
+      "sertifikat kp"
+    ],
+    "magang": ["magang", "mbkm", "msib", "konversi", "20 sks", "kampus merdeka"]
+  },
+  "topics": {
+    "syarat": ["syarat", "persyaratan", "minimal sks", "ipk minimal"],
+    "ketentuan": ["ketentuan", "syarat magang"],
+    "prosedur": ["prosedur", "cara daftar", "alur", "langkah", "daftar via"],
+    "waktu": [
+      "waktu",
+      "berapa bulan",
+      "durasi",
+      "pelaksanaan",
+      "minimal berapa",
+      "maksimal berapa"
+    ],
+    "dospem": ["dosen pembimbing", "dospem", "bimbingan"],
+    "seminar": ["seminar", "daftar seminar", "logbook"],
+    "laporan": ["laporan", "format", "deadline", "revisi"],
+    "sertifikat": ["sertifikat", "surat keterangan selesai"],
+    "wajib_tidak": ["wajib atau tidak", "apakah wajib", "sks kp"],
+    "konversi": ["konversi", "pilihan", "mata kuliah wajib"],
+    "perusahaan": [
+      "rekomendasi perusahaan",
+      "tempat kp",
+      "pt pln",
+      "telkom",
+      "krakatau steel"
+    ]
+  },
+  "general_intents": {
+    "perbedaan_kp_magang": [
+      "perbedaan",
+      "bedanya",
+      "kp vs magang",
+      "bandingkan"
+    ],
+    "info_mou_perusahaan": [
+      "mou",
+      "pks",
+      "perjanjian kerjasama",
+      "surat balasan"
+    ],
+    "gambaran_kerja_praktik": [
+      "gambaran",
+      "tujuan kp",
+      "manfaat",
+      "budaya kerja"
+    ]
+  }
+}

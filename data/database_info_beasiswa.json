@@ -1,0 +1,56 @@
+{
+  "scholarships_info": {
+    "scholarships": {
+      "kip_kuliah": {
+        "nama": "KIP Kuliah (KIP-K)",
+        "deskripsi": "Beasiswa dari pemerintah untuk mahasiswa yang memiliki keterbatasan ekonomi namun berprestasi.",
+        "syarat": "1. Lulusan SMA/SMK sederajat tahun berjalan atau 2 tahun sebelumnya.\n2. Memiliki potensi akademik baik tetapi terbatas ekonomi (dibuktikan dengan SKTM/Kartu KIP/PKH).\n3. Lulus seleksi penerimaan mahasiswa baru.",
+        "dokumen": "Kartu KIP/KKS/PKH (jika ada), SKTM dari Desa/Kelurahan, Slip Gaji Orang Tua, Foto Rumah (Tampak depan & ruang keluarga), Rapor.",
+        "waktu": "Biasanya dibuka bersamaan dengan jalur masuk SNBP, SNBT, dan Mandiri (Sekitar Februari - Juli).",
+        "benefit": "Pembebasan biaya kuliah (UKT) dan bantuan biaya hidup bulanan.",
+        "konsekuensi": "Wajib mempertahankan IPK minimal (biasanya 2.75 atau 3.00) dan tidak boleh cuti/menikah selama masa studi."
+      },
+      "djarum_beasiswa_plus": {
+        "nama": "Djarum Beasiswa Plus",
+        "deskripsi": "Beasiswa prestasi dari Djarum Foundation yang fokus pada pengembangan soft skills.",
+        "syarat": "1. Mahasiswa S1 Semester 4.\n2. IPK minimal 3.20 sampai semester 3.\n3. Aktif berorganisasi.\n4. Tidak sedang menerima beasiswa lain.",
+        "dokumen": "Transkrip Nilai, Sertifikat Organisasi/Prestasi, Surat Keterangan Mahasiswa Aktif, Pas Foto.",
+        "waktu": "Pendaftaran biasanya dibuka bulan Maret - Mei setiap tahunnya.",
+        "benefit": "Dana beasiswa selama 1 tahun dan pelatihan soft skills (Character Building, Leadership).",
+        "konsekuensi": "Wajib mengikuti seluruh rangkaian pelatihan soft skills yang diadakan Djarum Foundation."
+      },
+      "beasiswa_bi": {
+        "nama": "Beasiswa Bank Indonesia (GenBI)",
+        "deskripsi": "Beasiswa dari Bank Indonesia untuk mahasiswa berprestasi.",
+        "syarat": "1. Telah menyelesaikan 40 SKS (Minimal Semester 3).\n2. IPK minimal 3.00.\n3. Usia maksimal 23 tahun.\n4. Memiliki pengalaman aktivitas sosial.",
+        "dokumen": "Biodata (Form A.1), Transkrip Nilai, Surat Rekomendasi Akademik, Surat Motivasi (Motivation Letter).",
+        "waktu": "Biasanya sekitar bulan Februari - Maret (Sesuai kebijakan kemahasiswaan kampus).",
+        "benefit": "Uang saku per bulan dan tergabung dalam komunitas GenBI.",
+        "konsekuensi": "Wajib berperan aktif dalam komunitas GenBI dan kegiatan yang diselenggarakan Bank Indonesia."
+      },
+      "ppa": {
+        "nama": "Beasiswa PPA (Peningkatan Prestasi Akademik)",
+        "deskripsi": "Beasiswa dari Kemenristekdikti/Kemendikbud untuk mahasiswa dengan IPK tinggi.",
+        "syarat": "1. Mahasiswa aktif minimal semester 2.\n2. IPK minimal 3.00.\n3. Surat rekomendasi pimpinan fakultas.",
+        "dokumen": "KHS/Transkrip, Fotokopi KTM & KRS, Surat Pernyataan tidak menerima beasiswa lain.",
+        "waktu": "Biasanya privat/pertengahan tahun (Juni - Juli).",
+        "benefit": "Bantuan biaya pendidikan per semester.",
+        "konsekuensi": "Harus mempertahankan prestasi akademik."
+      }
+    },
+    "categories": {
+      "beasiswa_kurang_mampu": "🎓 **Kategori Kurang Mampu:**\n1. KIP Kuliah (KIP-K)\n2. Bantuan UKT Kemendikbud\n3. Beasiswa BAZNAS",
+      "beasiswa_prestasi": "🎓 **Kategori Prestasi Akademik/Soft Skill:**\n1. Djarum Beasiswa Plus\n2. Beasiswa Bank Indonesia (GenBI)\n3. Beasiswa PPA\n4. Beasiswa Unggulan Kemendikbud",
+      "beasiswa_riset": "🎓 **Kategori Riset & Inovasi:**\n1. Program Kreativitas Mahasiswa (PKM)\n2. Beasiswa Riset BAZNAS\n3. BRIN (Badan Riset dan Inovasi Nasional)"
+    },
+    "general_faq": {
+      "dokumen_beasiswa": "Dokumen umum yang wajib disiapkan untuk beasiswa biasanya: Transkrip Nilai (legalisir), KTM, KTP, Surat Keterangan Mahasiswa Aktif, Slip Gaji Orang Tua, dan Sertifikat Prestasi.",
+      "info_beasiswa_internal": "Beasiswa internal biasanya dikelola oleh kemahasiswaan Untirta, seperti Beasiswa Rektor atau bantuan UKT banding. Pantau terus web kemahasiswaan.untirta.ac.id.",
+      "info_beasiswa_eksternal": "Beasiswa eksternal berasal dari perusahaan/yayasan, contohnya: Djarum, Tanoto, BCA, dan Bank Indonesia.",
+      "seleksi_wawancara_beasiswa": "Tips wawancara: Pelajari profil pemberi beasiswa, jujur tentang kondisi ekonomi/prestasi, dan tunjukkan motivasi serta kontribusi apa yang akan kamu berikan.",
+      "kewajiban_penerima_beasiswa": "Secara umum kewajibannya adalah: Mempertahankan IPK, lulus tepat waktu, dan aktif dalam komunitas pemberi beasiswa (jika ada).",
+      "konversi_beasiswa": "Untuk konversi beasiswa (misal MBKM/IISMA) ke SKS, silakan konsultasikan dengan Koordinator Prodi karena aturannya bergantung pada kurikulum jurusan.",
+      "prosedur_pendaftaran_beasiswa": "Prosedur umum: 1. Cek syarat di website resmi. 2. Siapkan berkas. 3. Daftar online/serahkan berkas ke TU Fakultas. 4. Seleksi administrasi. 5. Wawancara (jika ada)."
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "track_names": {
+    "snbp": [
+      "snbp",
+      "jalur prestasi",
+      "jalur rapor",
+      "undangan",
+      "pdss",
+      "eligible",
+      "snpmb prestasi"
+    ],
+    "snbt": [
+      "snbt",
+      "jalur tes",
+      "utbk",
+      "skor utbk",
+      "snpmb tes",
+      "potensi skolastik",
+      "ujian komputer"
+    ],
+    "smmptn_barat": [
+      "smmptn",
+      "mandiri barat",
+      "smmptn barat",
+      "smmptnbarat",
+      "wilayah barat"
+    ],
+    "mandiri": [
+      "jalur mandiri",
+      "umb",
+      "mandiri untirta",
+      "pmb untirta",
+      "mandiri nilai utbk",
+      "mandiri prestasi"
+    ]
+  },
+  "topics": {
+    "persyaratan_masuk": [
+      "syarat",
+      "persyaratan",
+      "kriteria",
+      "siapa saja yang bisa",
+      "lulusan tahun"
+    ],
+    "alur_pendaftaran": [
+      "alur",
+      "prosedur",
+      "cara daftar",
+      "langkah",
+      "tahapan"
+    ],
+    "jadwal_pendaftaran": [
+      "jadwal",
+      "kapan dibuka",
+      "waktu",
+      "bulan apa",
+      "tanggal",
+      "pengumuman"
+    ],
+    "biaya_pendaftaran": [
+      "biaya",
+      "bayar berapa",
+      "gratis",
+      "harga pendaftaran",
+      "virtual account"
+    ],
+    "dokumen_pendaftaran": [
+      "dokumen",
+      "berkas",
+      "file",
+      "lampiran",
+      "rapor",
+      "ijazah",
+      "skl"
+    ],
+    "sistem_seleksi": [
+      "sistem seleksi",
+      "penilaian",
+      "cara lulus",
+      "skor utbk",
+      "rata-rata rapor"
+    ]
+  },
+  "faq_intents": {
+    "jalur_penerimaan": [
+      "jalur penerimaan",
+      "jalur masuk",
+      "cara masuk elektro",
+      "ada apa saja jalurnya"
+    ],
+    "biaya_pendaftaran": ["biaya pendaftaran umum", "tarif daftar"],
+    "dokumen_pendaftaran": ["dokumen wajib umum", "berkas pendaftaran umum"],
+    "jadwal_pendaftaran": [
+      "jadwal pendaftaran umum",
+      "kapan pendaftaran dibuka",
+      "pmb untirta"
+    ]
+  }
+}

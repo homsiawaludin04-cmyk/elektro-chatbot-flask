@@ -1,0 +1,62 @@
+{
+  "journal_names": {
+    "jurnal_volt": [
+      "jurnal volt",
+      "volt",
+      "jurnal elektro",
+      "jurnal ilmiah",
+      "publikasi internal",
+      "sinta"
+    ]
+  },
+  "topics": {
+    "scope": ["scope", "cakupan", "bidang", "menerima artikel apa saja"],
+    "link": ["link website", "url", "alamat web ojs", "situs"]
+  },
+  "guideline_intents": {
+    "submission": [
+      "cara submit",
+      "prosedur submit",
+      "langkah upload artikel",
+      "new submission",
+      "ojs"
+    ],
+    "template": [
+      "template jurnal",
+      "format penulisan",
+      "ieee style",
+      "mendeley",
+      "zotero",
+      "font",
+      "2 kolom"
+    ],
+    "review_process": [
+      "proses review",
+      "loa",
+      "berapa lama review",
+      "mitra bebestari",
+      "letter of acceptance"
+    ]
+  },
+  "faq_intents": {
+    "biaya_publikasi": [
+      "biaya publikasi",
+      "apc",
+      "bayar berapa",
+      "apakah gratis"
+    ],
+    "akun_ojs": [
+      "lupa password ojs",
+      "error login ojs",
+      "akun error",
+      "hubungi pengelola"
+    ],
+    "turnitin": [
+      "turnitin",
+      "plagiasi",
+      "similarity",
+      "batas maksimal turnitin",
+      "kemiripan"
+    ]
+  }
+}

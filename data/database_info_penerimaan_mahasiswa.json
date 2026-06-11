@@ -1,0 +1,52 @@
+{
+  "admission_info": {
+    "tracks": {
+      "snbp": {
+        "nama": "SNBP (Seleksi Nasional Berdasarkan Prestasi)",
+        "deskripsi": "Jalur undangan nasional berdasarkan nilai rapor dan prestasi akademik/non-akademik.",
+        "persyaratan_masuk": "1. Siswa SMA/SMK/MA kelas 12 pada tahun berjalan.\n2. Memiliki prestasi unggul (Eligible).\n3. Terdaftar di PDSS.\n4. Memiliki NISN dan NPSN.",
+        "alur_pendaftaran": "1. Pengumuman kuota sekolah.\n2. Registrasi akun SNPMB.\n3. Sekolah mengisi PDSS.\n4. Siswa mendaftar di portal SNPMB.\n5. Pemeringkatan dan Pengumuman.",
+        "jadwal_pendaftaran": "Biasanya dimulai Januari (Pembuatan Akun) hingga Februari (Pendaftaran). Pengumuman bulan Maret.",
+        "biaya_pendaftaran": "GRATIS (Ditanggung Pemerintah).",
+        "dokumen_pendaftaran": "Nilai Rapor Semester 1-5, Portofolio (untuk jurusan seni/olahraga), Sertifikat Prestasi (opsional).",
+        "sistem_seleksi": "Berdasarkan rata-rata nilai rapor seluruh mata pelajaran + nilai mata pelajaran pendukung + prestasi lainnya."
+      },
+      "snbt": {
+        "nama": "SNBT (Seleksi Nasional Berdasarkan Tes)",
+        "deskripsi": "Jalur seleksi nasional menggunakan tes berbasis komputer (UTBK).",
+        "persyaratan_masuk": "1. Lulusan SMA/SMK/MA 3 tahun terakhir (Tahun ini dan 2 tahun sebelumnya).\n2. Memiliki Akun SNPMB.\n3. Membayar biaya UTBK.",
+        "alur_pendaftaran": "1. Registrasi Akun SNPMB.\n2. Mendaftar UTBK-SNBT.\n3. Membayar biaya ujian.\n4. Mengikuti tes UTBK.\n5. Pengumuman hasil.",
+        "jadwal_pendaftaran": "Pendaftaran: Maret - April. Pelaksanaan Tes: April - Mei. Pengumuman: Juni.",
+        "biaya_pendaftaran": "Rp 200.000,- (Dapat berubah sesuai ketentuan pusat).",
+        "dokumen_pendaftaran": "Surat Keterangan Lulus (SKL) atau Ijazah, KTP/Kartu Pelajar, Kartu Peserta UTBK.",
+        "sistem_seleksi": "Murni berdasarkan skor hasil Tes Potensi Skolastik (TPS), Literasi, dan Penalaran Matematika dalam UTBK."
+      },
+      "smmptn_barat": {
+        "nama": "SMMPTN-Barat (Seleksi Mandiri Wilayah Barat)",
+        "deskripsi": "Jalur mandiri bersama yang diikuti oleh 25 PTN di wilayah Barat Indonesia (termasuk Untirta).",
+        "persyaratan_masuk": "1. Lulusan SMA/SMK/MA 3 tahun terakhir.\n2. Sehat jasmani dan rohani.\n3. Memiliki Ijazah/SKL.",
+        "alur_pendaftaran": "1. Daftar online di website pendaftaran.smmptnbarat.id.\n2. Bayar biaya pendaftaran di Bank mitra.\n3. Cetak kartu ujian.\n4. Ujian Tulis (UTBK Mandiri).",
+        "jadwal_pendaftaran": "Pendaftaran: Mei - Juni. Ujian: Akhir Juni. Pengumuman: Juli.",
+        "biaya_pendaftaran": "Rp 350.000,- (Saintek/Soshum) atau Rp 500.000,- (Campuran/IPI). *Cek web resmi untuk update.*",
+        "dokumen_pendaftaran": "Ijazah/SKL, Pas Foto terbaru, KTP.",
+        "sistem_seleksi": "Berdasarkan hasil Ujian Tulis Berbasis Komputer (UTBK) yang diselenggarakan panitia SMMPTN-Barat."
+      },
+      "mandiri": {
+        "nama": "Seleksi Mandiri (UMB / Nilai UTBK / Prestasi)",
+        "deskripsi": "Jalur masuk yang dikelola mandiri oleh Universitas (Bisa via Nilai UTBK atau Ujian Mandiri Kampus).",
+        "persyaratan_masuk": "Tergantung jenis mandiri (Nilai UTBK atau Ujian Tulis). Umumnya lulusan 3 tahun terakhir.",
+        "alur_pendaftaran": "Daftar via website pmb.untirta.ac.id -> Bayar Virtual Account -> Finalisasi Data -> Cetak Kartu.",
+        "jadwal_pendaftaran": "Juni - Juli (Setelah pengumuman SNBT).",
+        "biaya_pendaftaran": "Kisaran Rp 350.000 - Rp 500.000.",
+        "dokumen_pendaftaran": "Sertifikat Nilai UTBK (jika jalur nilai), Ijazah/SKL, Portofolio.",
+        "sistem_seleksi": "Baisa menggunakan Nilai UTBK-SNBT tahun berjalan atau Ujian Tulis Mandiri (UMB)."
+      }
+    },
+    "general_faq": {
+      "jalur_penerimaan": "Secara umum ada 3 jalur utama: 1. SNBP (Prestasi/Rapor). 2. SNBT (Tes UTBK). 3. Mandiri (SMMPTN-Barat / UMB).",
+      "biaya_pendaftaran": "Biaya variatif: SNBP (Gratis), SNBT (200rb), Mandiri (350rb-500rb).",
+      "dokumen_pendaftaran": "Dokumen wajib umum: Ijazah/SKL, KTP, dan Pas Foto. Dokumen khusus menyesuaikan jalur (Rapor untuk SNBP, Skor UTBK untuk Mandiri Nilai).",
+      "jadwal_pendaftaran": "SNBP (Jan-Feb), SNBT (Mar-Mei), Mandiri (Jun-Jul). Pantau terus web resmi pmb.untirta.ac.id."
+    }
+  }
+}

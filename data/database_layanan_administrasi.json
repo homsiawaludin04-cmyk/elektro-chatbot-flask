@@ -1,0 +1,151 @@
+{
+  "layanan_administrasi_kontak": {
+    "contacts": {
+      "admin_tu": {
+        "nama": "Admin Tata Usaha (TU) / Secretariat",
+        "wa": "0812-XXXX-XXXX (Chat Only)",
+        "email": "elektro@untirta.ac.id",
+        "lokasi": "Gedung A Lantai 1 (Lobi Utama)."
+      },
+      "koordinator": {
+        "kp": {
+          "jabatan": "Koordinator Kerja Praktik (KP)",
+          "nama_dosen": "Pak Masjudin",
+          "info_kontak": "Hubungi via Grup Telegram Info KP atau Email: kp.elektro@untirta.ac.id"
+        },
+        "ta": {
+          "jabatan": "Koordinator Tugas Akhir (TA)",
+          "nama_dosen": "Pak Rian",
+          "info_kontak": "Hubungi via Grup Telegram Info TA atau Email: ta.elektro@untirta.ac.id"
+        },
+        "mbkm": {
+          "jabatan": "Koordinator MBKM",
+          "nama_dosen": "Pak Teguh",
+          "info_kontak": "Temui langsung di Ruang Dosen Jurusan Teknik Elektro."
+        }
+      },
+      "daftar_kontak_dosen": {
+        "pak_rocky": {
+          "nama_lengkap": "Dr. Eng. Rocky Alfanz, S.T., M.Sc.",
+          "wa": "0812-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "rocky.alfanz@untirta.ac.id",
+          "ruangan": "Ruang Ketua Jurusan, Gedung FT Lantai 1"
+        },
+        "pak_masjudin": {
+          "nama_lengkap": "Bapak Masjudin, S.T., M.T.",
+          "wa": "0813-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "masjudin@untirta.ac.id",
+          "ruangan": "Ruang Dosen Elektro, Gedung FT Lantai 2"
+        },
+        "pak_romi": {
+          "nama_lengkap": "Dr. Romi Wiryadinata, S.T., M.Eng.",
+          "wa": "0812-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "romi.wiryadinata@untirta.ac.id",
+          "ruangan": "Ruang Dosen Instrumentasi & Kendali, Gedung FT"
+        },
+        "pak_teguh": {
+          "nama_lengkap": "Dr. Ing. Teguh Firmansyah, S.T., M.T.",
+          "wa": "0819-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "teguhfirmansyah@untirta.ac.id",
+          "ruangan": "Ruang Kepala Laboratorium Telekomunikasi, Gedung Lab Terpadu"
+        },
+        "pak_rian": {
+          "nama_lengkap": "Bapak Rian Fahrizal, S.T., M.Eng.",
+          "wa": "0857-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "rian.fahrizal@untirta.ac.id",
+          "ruangan": "Ruang Dosen Elektro, Gedung FT Lantai 2"
+        },
+        "prof_alimuddin": {
+          "nama_lengkap": "Prof. Dr. Alimuddin, S.T., M.M., M.T.",
+          "wa": "0811-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "alimuddin@untirta.ac.id",
+          "ruangan": "Ruang Guru Besar / Dosen Komputer, Gedung FT"
+        },
+        "bu_irma": {
+          "nama_lengkap": "Dr. Irma Saraswati, S.Si., M.T.",
+          "wa": "0878-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "irma.saraswati@untirta.ac.id",
+          "ruangan": "Ruang Dosen Sistem Kendali, Gedung FT Lantai 2"
+        },
+        "pak_supriyanto": {
+          "nama_lengkap": "Dr. Ir. Supriyanto, S.T., M.Sc., IPM.",
+          "wa": "0813-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "supriyanto@untirta.ac.id",
+          "ruangan": "Ruang Dosen Sistem Tenaga Listrik, Gedung FT"
+        },
+        "pak_iman": {
+          "nama_lengkap": "Dr. Ing. Muhammad Iman Santoso, S.T., M.Sc.",
+          "wa": "0852-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "iman.santoso@untirta.ac.id",
+          "ruangan": "Ruang Laboratorium Komputer & Jaringan"
+        },
+        "pak_otong": {
+          "nama_lengkap": "Bapak Muhammad Otong, S.T., M.T.",
+          "wa": "0812-XXXX-XXXX (Chat via WA, perhatikan tata krama)",
+          "email": "m.otong@untirta.ac.id",
+          "ruangan": "Ruang Laboratorium Mesin-Mesin Listrik"
+        }
+      }
+    },
+    "services": {
+      "surat_keterangan": {
+        "nama": "Layanan Surat Keterangan",
+        "jenis": "Surat Keterangan Aktif Kuliah, Surat Pengantar Kerja Praktik (KP), Surat Izin Penelitian, dan Surat Rekomendasi Beasiswa.",
+        "prosedur": "1. Isi formulir permohonan surat di loket Tata Usaha (TU) atau via link Google Form Jurusan.\n2. Lampirkan KTM dan KRS semester berjalan.\n3. Tunggu proses pembuatan (biasanya 1-3 hari kerja).\n4. Ambil di loket TU saat jam kerja."
+      },
+      "legalisasi_dokumen": {
+        "nama": "Legalisir Ijazah & Transkrip",
+        "syarat": "Membawa dokumen asli (Ijazah/Transkrip) dan fotokopi yang akan dilegalisir (maksimal 5-10 lembar).",
+        "prosedur": "1. Serahkan berkas ke bagian akademik/TU.\n2. Petugas memverifikasi dengan dokumen asli.\n3. Proses tanda tangan Dekan/Wakil Dekan.\n4. Stempel basah.\n5. Pengambilan (estimasi 2-3 hari).",
+        "biaya": "Biasanya gratis untuk alumni baru (periode tertentu), namun mungkin ada biaya administrasi untuk alumni lama (cek kebijakan fakultas)."
+      },
+      "pengambilan_dokumen": {
+        "nama": "Pengambilan Ijazah & Transkrip Asli",
+        "syarat": "1. Sudah mengikuti Wisuda.\n2. Menunjukkan Bukti Bebas Pustaka (Perpus Pusat & Ruang Baca).\n3. Menunjukkan Bukti Bebas Lab.\n4. Membawa KTM asli (untuk ditarik/dilubangi).\n5. Tidak boleh diwakilkan (jika terpaksa, wajib Surat Kuasa bermaterai).",
+        "lokasi": "Sub-bagian Akademik Fakultas Teknik (bukan di Prodi/Jurusan)."
+      },
+      "pengajuan_cuti": {
+        "nama": "Cuti Akademik",
+        "aturan": "Mahasiswa boleh cuti maksimal 2 semester (tidak berturut-turut). Cuti tidak dihitung dalam masa studi.",
+        "syarat": "1. Minimal sudah menempuh 2 semester (Tingkat 1 tidak boleh cuti).\n2. Tidak berstatus penerima beasiswa (biasanya beasiswa akan gugur).",
+        "prosedur": "1. Ajukan permohonan cuti melalui SIAKAD sebelum masa pembayaran UKT berakhir.\n2. Cetak surat permohonan, minta TTD Dosen Wali & Kajur.\n3. Serahkan ke Bagian Akademik Fakultas.\n4. Status di SIAKAD berubah menjadi 'Cuti'."
+      },
+      "persyaratan_wisuda": {
+        "nama": "Pendaftaran Wisuda",
+        "syarat": "1. Lulus Sidang Skripsi (Status Lulus di Berita Acara).\n2. Menyerahkan Skripsi Hardcover yang sudah disahkan.\n3. Upload Skripsi di Repository Kampus.\n4. Skor TOEFL/EPrT minimal 450.\n5. Poin SKPI (Sertifikat kegiatan) terpenuhi.\n6. Bebas Pustaka & Keuangan (UKT lunas)."
+      }
+    },
+    "krs_services": {
+      "info_krs": {
+        "nama": "Pengisian Kartu Rencana Studi (KRS)",
+        "prosedur": "1. Login ke SIAKAD (siakad.untirta.ac.id).\n2. Pilih menu 'KRS' -> 'Isi KRS'.\n3. Pilih mata kuliah yang dibuka (sesuai semester/konsentrasi).\n4. Klik 'Simpan' dan pastikan statusnya 'Draft' (belum divalidasi).",
+        "jadwal": "Jadwal pengisian KRS biasanya 1-2 minggu sebelum kuliah perdana dimulai (Cek Kalender Akademik di website jurusan/fakultas).",
+        "masalah_umum": "Jika kelas penuh atau bentrok, segera hubungi Admin Prodi atau Dosen Wali untuk solusi (buka kelas baru/pindah kelas)."
+      },
+      "perwalian": {
+        "nama": "Perwalian & Dosen Wali",
+        "definisi": "Proses konsultasi akademik antara mahasiswa dengan Dosen Pembimbing Akademik (PA) sebelum semester dimulai.",
+        "tujuan": "Mengevaluasi hasil studi semester lalu, merencanakan pengambilan matkul semester depan, dan **VALIDASI KRS**.",
+        "aturan": "Mahasiswa WAJIB melakukan perwalian (klik tombol 'Minta Validasi' di SIAKAD atau tatap muka). Jika tidak divalidasi Dosen Wali, nama Anda tidak akan masuk Absensi Kuliah."
+      },
+      "jumlah_sks_semester": {
+        "nama": "Aturan Beban SKS Maksimal",
+        "aturan": "Jatah SKS semester depan ditentukan oleh **Indeks Prestasi Semester (IPS)** saat ini:\n- IPS ≥ 3.00 : Maksimal 24 SKS\n- IPS 2.50 - 2.99 : Maksimal 21 SKS\n- IPS 2.00 - 2.49 : Maksimal 18 SKS\n- IPS < 2.00 : Maksimal 15 SKS",
+        "semester_1_2": "Khusus mahasiswa Semester 1 dan 2, biasanya SKS dipaketkan (20-22 SKS) tanpa melihat IPS."
+      },
+      "cuti_krs": {
+        "nama": "Aturan Cuti Saat Masa KRS",
+        "aturan": "Jika Anda berencana Cuti Akademik, Anda TIDAK PERLU mengisi KRS. Segera ajukan surat cuti ke Tata Usaha sebelum masa pembayaran UKT berakhir."
+      },
+      "revisi_krs": {
+        "nama": "Masa Revisi KRS (Batal/Tambah)",
+        "aturan": "Masa Revisi KRS (Batal/Tambah) biasanya dibuka 1 minggu setelah kuliah dimulai. Gunakan kesempatan ini jika ingin membatalkan matkul atau pindah kelas."
+      }
+    },
+    "general_info": {
+      "jam_layanan": "Jam Operasional Tata Usaha (TU): Senin - Jumat, Pukul 08.00 - 16.00 WIB. (Istirahat 12.00 - 13.00).",
+      "lokasi_tu": "Kantor Tata Usaha (TU) Teknik Elektro berada di Gedung A Lantai 1 (dekat lobi utama).",
+      "email_resmi": "Email resmi jurusan: elektro@untirta.ac.id (Gunakan subjek email yang jelas saat mengirim pesan)."
+    }
+  }
+}

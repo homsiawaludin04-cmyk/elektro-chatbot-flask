@@ -1,0 +1,138 @@
+{
+  "lab_names": {
+    "lab_dasar_elektro": [
+      "lab dasar",
+      "dasel",
+      "rangkaian listrik",
+      "elektronika dasar",
+      "fisika dasar",
+      "osiloskop analog",
+      "breadboard"
+    ],
+    "lab_telekomunikasi": [
+      "lab telekomunikasi",
+      "lab telkom",
+      "multimedia",
+      "sistem komunikasi",
+      "antena",
+      "propagasi",
+      "spectrum analyzer",
+      "fiber optik"
+    ],
+    "lab_kendali": [
+      "lab kendali",
+      "instrumentasi",
+      "robotika",
+      "plc",
+      "scada",
+      "sistem kontrol",
+      "siemens",
+      "omron",
+      "pid"
+    ],
+    "lab_sistem_tenaga": [
+      "lab tenaga",
+      "lab listrik",
+      "lab power",
+      "mesin listrik",
+      "transmisi",
+      "distribusi",
+      "tegangan tinggi",
+      "transformator",
+      "trafo 3 fasa"
+    ],
+    "lab_komputer": [
+      "lab komputer",
+      "lab jaringan",
+      "cisco",
+      "mikrotik",
+      "pemrograman",
+      "iot",
+      "raspberry pi",
+      "arduino",
+      "server rack"
+    ]
+  },
+  "research_names": {
+    "lab_riset_energi": [
+      "riset energi",
+      "riset ebt",
+      "solar cell",
+      "turbin angin",
+      "baterai"
+    ],
+    "lab_riset_cerdas": [
+      "riset sistem cerdas",
+      "riset robotika",
+      "artificial intelligence",
+      "ai",
+      "deep learning",
+      "humanoid robot"
+    ],
+    "lab_riset_siber": [
+      "riset siber",
+      "riset keamanan",
+      "cyber security",
+      "malware",
+      "forensics"
+    ]
+  },
+  "topics": {
+    "lokasi": [
+      "lokasi",
+      "di mana",
+      "dimana tempatnya",
+      "posisi",
+      "lantai berapa",
+      "gedung apa"
+    ],
+    "fokus": [
+      "fokus",
+      "praktikum apa saja",
+      "belajar apa aja",
+      "mempelajari apa"
+    ],
+    "alat_utama": [
+      "alat utama",
+      "alat apa aja",
+      "fasilitas alat",
+      "instrumen",
+      "peralatan"
+    ]
+  },
+  "general_intents": {
+    "tata_tertib_lab": [
+      "tata tertib",
+      "aturan lab",
+      "jas lab",
+      "peraturan",
+      "dilarang makan"
+    ],
+    "syarat_aslab": ["syarat aslab", "jadi asisten lab", "rekrutmen aslab"],
+    "peminjaman_alat": [
+      "pinjam alat",
+      "peminjaman alat",
+      "cara pinjam",
+      "prosedur pinjam"
+    ],
+    "pelaporan_kerusakan_lab": [
+      "lapor rusak",
+      "alat rusak",
+      "merusakkan alat",
+      "logbook kerusakan"
+    ],
+    "perbedaan_lab_mahasiswa_dosen": [
+      "perbedaan lab",
+      "teaching lab",
+      "research lab",
+      "lab riset vs lab praktikum"
+    ],
+    "staf_lab": ["staf lab", "laboran", "teknisi plp", "siapa yang mengelola"],
+    "izin_lab": [
+      "izin lab",
+      "penggunaan lab",
+      "surat izin penggunaan",
+      "luar jam praktikum"
+    ]
+  }
+}

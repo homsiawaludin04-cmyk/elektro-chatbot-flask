@@ -1,0 +1,359 @@
+info:informasi
+dospem:dosen pembimbing
+dw:dosen wali
+sempro:seminar proposal
+sks:satuan kredit semester
+matkul:mata kuliah
+yg:yang
+gak:tidak
+bgt:banget
+semhas:seminar hasil
+krs:kartu rencana studi
+sks:satuan kredit semester
+matkul:mata kuliah
+ipk:indeks prestasi kumulatif
+pkl:praktik kerja lapangan
+kp:kerja praktik
+kps:konsentrasi
+lab:laboratorium
+tu:tata usaha
+kajur:kepala jurusan
+prodi:program studi
+yg:yang
+gak:tidak
+ga:tidak
+bgt:banget
+jg:juga
+krn:karena
+tp:tapi
+dr:dari
+k:ke
+kik:konsentrasi instrumentasi kendali
+kst:konsentrasi sistem tenaga
+ktk:konsentrasi telekomunikasi komputer
+yg:yang
+di:pada
+matkul:mata kuliah
+dospem:dosen pembimbing
+sempro:seminar proposal
+semhas:seminar hasil
+ta:tugas akhir
+kp:kerja praktik
+krs:kartu rencana studi
+ipk:indeks prestasi kumulatif
+tu:tata usaha
+lab:laboratorium
+aja:saja
+gimana:bagaimana
+tp:tapi
+trs:terus
+pkl:praktik kerja lapangan
+labtek:laboratorium teknik
+aslab:asisten laboratorium
+ukt:uang kuliah tunggal
+uts:ujian tengah semester
+uas:ujian akhir semester
+s2:pascasarjana
+smk:sekolah menengah kejuruan
+mou:perjanjian kerja sama
+mbkm:merdeka belajar
+tf:tensorflow
+mhs:mahasiswa
+jrsn:jurusan
+smt:semester
+prk:praktikum
+srt:surat
+bdk:bidang keahlian
+bgt:banget
+bngst:banget
+jg:juga
+krn:karena
+tp:tapi
+trs:terus
+kpn:kapan
+dmn:di mana
+dr:dari
+k:ke
+sm:sama
+aja:saja
+gimana:bagaimana
+knp:kenapa
+kek:seperti
+udh:sudah
+blm:belum
+msh:masih
+sy:saya
+km:kamu
+mrk:mereka
+kn:kan
+sbg:sebagai
+dsb:dan sebagainya
+dll:dan lain-lain
+pd:pada
+kdg:kadang
+keknya:sepertinya
+btw:ngomong-ngomong
+sdh:sudah
+blh:boleh
+hrs:harus
+gmn:bagaimana
+bbrp:beberapa
+trs:terus
+kpn:kapan
+apakh:apakah
+matkul:mata kuliah
+tknik:teknik
+elekro:elektro
+juruan:jurusan
+sidng:sidang
+slsai:selesai
+lulus:kelulusan
+srt:surat
+lporan:laporan
+dokmen:dokumen
+pmbmbing:pembimbing
+mnat:minat
+pminatan:peminatan
+pratikum:praktikum
+prasyart:prasyarat
+syarat:persyaratan
+syrt:persyaratan
+prsdur:prosedur
+prsarat:persyaratan
+jdwl:jadwal
+tntang:tentang
+sblm:sebelum
+stlh:setelah
+sring:sering
+tntu:tentu
+mngetahui:mengetahui
+prbedaan:perbedaan
+prsyaratan:persyaratan
+admin:administrasi
+adminstrasi:administrasi
+pnjuan:pengajuan
+pnjman:peminjaman
+pndftaran:pendaftaran
+pnilaian:penilaian
+pnelitian:penelitian
+pmbrian:pemberian
+pmbgn:pembagian
+pnjmn:peminjaman
+pnjm:pinjam
+pmntan:peminatan
+mngambil:mengambil
+mngurus:mengurus
+mngrjakan:mengerjakan
+mnjadi:menjadi
+mlihat:melihat
+mmberikan:memberikan
+mmbtuhkan:membutuhkan
+mmbuat:membuat
+mmbuatkan:membuatkan
+mngapa:mengapa
+mngajar:mengajar
+mngulang:mengulang
+mnggunakan:menggunakan
+mngikuti:mengikuti
+mngukur:mengukur
+mngatasi:mengatasi
+mnghitung:menghitung
+mnghubungi:menghubungi
+mngirim:mengirim
+mnjdi:menjadi
+mnta:meminta
+mlkukan:melakukan
+mlngkapi:melengkapi
+mlnjutkan:melanjutkan
+kmpus:kampus
+kliah:kuliah
+prtemuan:pertemuan
+prtanyaan:pertanyaan
+prblm:problem
+prlu:perlu
+prtama:pertama
+prnah:pernah
+prbaiki:perbaikan
+prbaikan:perbaikan
+sksnya:sks
+jadwalnya:jadwal
+nilainya:nilai
+bnyk:banyak
+dngn:dengan
+ktika:ketika
+mngkn:mungkin
+mndapat:mendapat
+spt:seperti
+syarat2:persyaratan
+prosedur2:prosedur
+jls:jelas
+brp:berapa
+ap:apa
+msh:masih
+blh:boleh
+gatau:tidak tahu
+tau:tahu
+kl:kalau
+kalo:kalau
+pke:pakai
+pake:pakai
+dmn:di mana
+kmn:ke mana
+syp:siapa
+td:tadi
+skrg:sekarang
+skrng:sekarang
+bkn:bukan
+tlg:tolong
+tlng:tolong
+trus:terus
+mksd:maksud
+mksud:maksud
+ngga:tidak
+gaperlu:tidak perlu
+gaperlu:tidak usah
+gbs:tidak bisa
+gbsa:tidak bisa
+gtau:tidak tahu
+jgn:jangan
+sgt:sangat
+bnget:banget
+sngt:sangat
+mnta:meminta
+mlakukan:melakukan
+mlh:malah
+mlainkan:melainkan
+mlkukan:melakukan
+mkin:makin
+mncoba:mencoba
+mnjdi:menjadi
+mngkin:mungkin
+mnta:minta
+mhon:mohon
+mmg:memang
+sbnarnya:sebenarnya
+sbnrnya:sebenarnya
+mndapatkan:mendapatkan
+mlmpirkan:melampirkan
+mnylsaikan:menyelesaikan
+mnysul:menyusul
+ktemu:bertemu
+ktemu:ketemu
+prtama:pertama
+prtma:pertama
+prnh:pernah
+sbgai:sebagai
+sblum:sebelum
+stlah:setelah
+stlh:setelah
+kmungkinan:kemungkinan
+bhkan:bahkan
+sya:saya
+dg:dengan
+bisaa:bisa
+bs:bisa
+bsa:bisa
+krna:karena
+knp:kenapa
+dosenpembimbing:dosen pembimbing
+semhas:seminar hasil
+ta:tugas akhir
+kps:konsentrasi
+labkom:laboratorium komputer
+ruangkelas:ruang kelas
+fasum:fasilitas umum
+perpust:perpustakaan
+perpus:perpustakaan
+bimak:bimbingan akademik
+bimtes:bimbingan teknis
+bimtek:bimbingan teknis
+pkl:praktik kerja lapangan
+kp:kerja praktik
+kti:tugas akhir
+dpa:dosen pembimbing akademik
+doswal:dosen wali
+bima:biro administrasi
+baak:biro akademik
+bauk:biro umum
+pembayaran:bayar
+ukt:uang kuliah tunggal
+bebasukt:bebas ukt
+nonukt:non ukt
+sertif:sertifikat
+sertifikat:sertifikat
+buku:buku
+jurnal:jurnal
+laporan:laporan
+laprn:laporan
+pengumuman:pengumuman
+info:informasi
+infrmasi:informasi
+adm:administrasi
+prosedur:prosedur
+dok:dokumen
+dokumen:dokumen
+form:formulir
+surat:surat
+sk:surat keputusan
+sp:surat peringatan
+suratket:surat keterangan
+surket:surat keterangan
+transkrip:transkrip nilai
+legalisir:legalisasi
+ijazah:ijazah
+syaratkelulusan:syarat kelulusan
+syarattamat:syarat kelulusan
+lulus:kelulusan
+mou:perjanjian kerja sama
+mitra:perusahaan mitra
+hme:himpunan mahasiswa elektro
+urc:untirta robotic club
+fisdas:fisika dasar
+matek:matematika teknik
+psd:pengolahan sinyal digital
+td:teknik digital
+rl:rangkaian listrik
+telkom:telekomunikasi komputer
+dasel:dasar elektronika
+komnum:komputasi numerik
+prak:praktikum
+dstl:dasar sistem tenaga listrik
+kimdas:kimia dasar
+alpro:algoritma dan pemrograman
+probstat:probabilitas dan statistik
+dasmik:dasar mikroprosesor
+dastel:dasar telekomunikasi
+medel:medan elektromagnetik
+penglis:pengukuran listrik
+dsk:dasar sistem kendali
+metopen:metodologi penelitian
+spi:sistem penggerak industri
+k3:kesehatan dan keselamatan kerja
+gamtek:gambar elektro teknik
+kkm:kuliah kerja mahasiswa
+stuban:studi kebantenan
+ketapang:ketahanan pangan
+etprof:etika profesi
+techno:technopreneurship
+elday:elektronika daya
+skd:sistem kendali digital
+tst:teknologi sensor dan transducer
+pis:pemodelan dan identifikasi sistem
+skm:sistem kendali multivariable
+jarkom:jaringan komputer
+komdat:komunikasi data
+prolan:pemrograman lanjut
+iot:internet of things
+kbn:komunikasi bergerak nirkabel
+ml:machine learning
+rpl:rekayasa perangkat lunak
+te:teknik elektro
+basdat:basis data
+ast:analisis sistem tenaga
+meli:mesin listrik
+ebt:energi baru terbarukan
+sko:sistem kendali optimal
+maba:mahasiswa baru
+pmb:penerimaan mahasiswa baru
+camaba:calon mahasiswa baru
+loker:lowongan pekerjaan

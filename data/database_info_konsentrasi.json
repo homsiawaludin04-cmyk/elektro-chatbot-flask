@@ -1,0 +1,31 @@
+{
+  "concentrations_info": {
+    "concentrations": {
+      "ktk": {
+        "nama": "Konsentrasi Telekomunikasi & Komputer (KTK)",
+        "definisi": "Konsentrasi yang menggabungkan ilmu rekayasa telekomunikasi (jaringan, sinyal, nirkabel) dengan rekayasa komputer (jaringan data, keamanan siber, IoT).",
+        "fokus": "Fokus pada pengiriman data, jaringan 4G/5G, fiber optik, Internet of Things (IoT), keamanan jaringan, dan pengolahan sinyal digital.",
+        "matkul": "Jaringan Komputer Lanjut, Komunikasi Bergerak Nirkabel, Antena & Propagasi, Keamanan Jaringan, Sistem Komunikasi Serat Optik, Pengolahan Citra Digital.",
+        "prospek": "Network Engineer, RF Engineer (Telkomsel/Indosat), Cyber Security Analyst, IoT Developer, System Administrator."
+      },
+      "kst": {
+        "nama": "Konsentrasi Sistem Tenaga (KST)",
+        "definisi": "Konsentrasi yang mempelajari pembangkitan, transmisi, distribusi, dan pemanfaatan energi listrik (Arus Kuat).",
+        "fokus": "Fokus pada sistem kelistrikan tegangan tinggi, gardu induk, perlindungan sistem tenaga, mesin-mesin listrik, dan energi baru terbarukan (EBT).",
+        "matkul": "Analisis Sistem Tenaga, Mesin Listrik, Teknik Tegangan Tinggi, Proteksi Sistem Tenaga, Energi Baru Terbarukan, Manajemen Energi.",
+        "prospek": "Electrical Engineer di PLN/Indonesia Power, Teknisi Pembangkitan, Konsultan Energi, Engineer di Industri Manufaktur/Migas."
+      },
+      "kik": {
+        "nama": "Konsentrasi Instrumentasi & Kendali (KIK)",
+        "definisi": "Konsentrasi yang mempelajari sistem otomatisasi, pengukuran besaran fisik, dan pengendalian sistem (Arus Lemah).",
+        "fokus": "Fokus pada robotika, PLC, SCADA, sensor & tranduser, sistem kendali otomatis di industri, dan instrumentasi medis.",
+        "matkul": "Sistem Kendali Digital, Robotika, Instrumentasi Industri, PLC & SCADA, Sistem Kendali Cerdas (AI Control), Elektronika Industri.",
+        "prospek": "Automation Engineer, Instrumentation Engineer (Migas/Pabrik), Robotics Engineer, Control System Integrator."
+      }
+    },
+    "general": {
+      "perbedaan_konsentrasi": "PERBEDAAN SINGKAT:\n1. KTK: Urusan DATA & SINYAL (Internet, HP, Satelit).\n2. KST: Urusan LISTRIK BESAR (Pembangkit, Trafo, Kabel SUTET).\n3. KIK: Urusan OTOMASI (Robot, Sensor, Mesin Pabrik Otomatis).",
+      "memilih_konsentrasi": "TIPS MEMILIH:\n- Pilih KTK jika suka coding, jaringan, dan gadget.\n- Pilih KST jika suka hitungan fisik, mesin besar, dan lapangan.\n- Pilih KIK jika suka robot, logika sistem, dan ngoprek alat elektronik."
+    }
+  }
+}

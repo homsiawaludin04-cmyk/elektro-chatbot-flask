@@ -1,0 +1,91 @@
+{
+  "scholarship_names": {
+    "kip_kuliah": [
+      "kip kuliah",
+      "kip k",
+      "kipk",
+      "sktm",
+      "tidak mampu",
+      "ekonomi lemah",
+      "pemerintah",
+      "kip"
+    ],
+    "djarum_beasiswa_plus": [
+      "djarum plus",
+      "djarum beasiswa",
+      "djarum foundation",
+      "leadership"
+    ],
+    "beasiswa_bi": [
+      "beasiswa bi",
+      "bank indonesia",
+      "genbi",
+      "komunitas genbi",
+      "uang saku"
+    ],
+    "ppa": [
+      "beasiswa ppa",
+      "peningkatan prestasi",
+      "kemendikbud",
+      "kemenristekdikti"
+    ]
+  },
+  "topics": {
+    "syarat": [
+      "syarat",
+      "persyaratan",
+      "kriteria",
+      "minimal ipk",
+      "semester berapa"
+    ],
+    "dokumen": ["dokumen", "berkas", "file", "lampiran", "surat rekomendasi"],
+    "waktu": ["waktu pendaftaran", "kapan dibuka", "jadwal", "bulan apa"],
+    "benefit": [
+      "benefit",
+      "keuntungan",
+      "dapat apa aja",
+      "dana",
+      "fasilitas beasiswa"
+    ],
+    "konsekuensi": [
+      "konsekuensi",
+      "kewajiban",
+      "sanksi",
+      "tidak boleh",
+      "mempertahankan ipk"
+    ]
+  },
+  "category_intents": {
+    "beasiswa_kurang_mampu": [
+      "kategori kurang mampu",
+      "miskin",
+      "bantuan ukt",
+      "baznas ukt"
+    ],
+    "beasiswa_prestasi": ["kategori prestasi", "unggulan", "beasiswa swasta"],
+    "beasiswa_riset": ["kategori riset", "beasiswa penelitian", "pkm", "brin"]
+  },
+  "faq_intents": {
+    "dokumen_beasiswa": ["dokumen umum", "berkas wajib"],
+    "info_beasiswa_internal": [
+      "beasiswa internal",
+      "rektor",
+      "banding ukt",
+      "kemahasiswaan untirta",
+      "internal"
+    ],
+    "info_beasiswa_eksternal": ["beasiswa eksternal", "yayasan", "perusahaan"],
+    "seleksi_wawancara_beasiswa": [
+      "wawancara beasiswa",
+      "tips wawancara",
+      "interview"
+    ],
+    "kewajiban_penerima_beasiswa": ["kewajiban umum", "tanggung jawab"],
+    "konversi_beasiswa": ["konversi beasiswa", "iisma sks", "mbkm beasiswa"],
+    "prosedur_pendaftaran_beasiswa": [
+      "prosedur umum",
+      "cara daftar beasiswa",
+      "alur pendaftaran"
+    ]
+  }
+}
