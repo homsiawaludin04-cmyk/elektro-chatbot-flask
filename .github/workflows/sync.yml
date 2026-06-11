@@ -21,4 +21,4 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         # GANTI 'username_hf_kamu' dengan username asli Hugging Face kamu!
-        run: git push --force https://homsi24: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/homsi24/elektro-chatbot-flask-ai main
+        run: git push --force https://homsi24:$HF_TOKEN@huggingface.co/spaces/homsi24/elektro-chatbot-flask-ai main
