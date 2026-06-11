@@ -1,0 +1,24 @@
+name: Sync to Hugging Face Spaces
+
+on:
+  push:
+    branches: [main]
+
+  # Mengizinkan jalannya sinkronisasi secara manual dari tab Actions GitHub
+  workflow_dispatch:
+
+jobs:
+  sync-to-hub:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+          lfs: true
+
+      - name: Push to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        # GANTI 'username_hf_kamu' dengan username asli Hugging Face kamu!
+        run: git push --force https://homsi24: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/homsi24/elektro-chatbot-flask-ai main
